@@ -2,6 +2,41 @@
 
 # Changelog 2026-10
 
+### 2026-10-08 · feat(setup): add verified model and voice installation walkthrough (&#35;33)
+
+Commit: [2537e9362f2aeb97b3a07e80fb11f9156a56b994](https://github.com/YoungJibbit95/YJarvis/commit/2537e9362f2aeb97b3a07e80fb11f9156a56b994)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 2 | 2 |
+| <code>CONTRIBUTING.md</code> | 7 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;audio.py</code> | 10 | 3 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;audio&#95;playback.py</code> | 10 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;db.py</code> | 18 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;main.py</code> | 11 | 1 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;api.py</code> | 7 | 2 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;components.py</code> | 191 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;downloads.py</code> | 167 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;install&#95;api.py</code> | 47 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;installation.py</code> | 247 | 0 |
+| <code>apps&#47;desktop&#47;electron&#47;packaged.cjs</code> | 14 | 2 |
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 12 | 2 |
+| <code>apps&#47;desktop&#47;src&#47;api.ts</code> | 16 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;motion.css</code> | 15 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;GuidedInstaller.tsx</code> | 118 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupGate.tsx</code> | 15 | 8 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupStatusView.tsx</code> | 4 | 3 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;installTypes.ts</code> | 24 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;setup.css</code> | 19 | 5 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 1 | 0 |
+| <code>docs&#47;architecture&#47;guided-setup.md</code> | 123 | 0 |
+| <code>docs&#47;development.md</code> | 3 | 0 |
+| <code>tests&#47;desktop&#47;guided-setup.test.cjs</code> | 35 | 0 |
+| <code>tests&#47;desktop&#47;product-presentation.test.cjs</code> | 8 | 1 |
+| <code>tests&#47;packaging&#47;backend-port.test.cjs</code> | 17 | 0 |
+| <code>tests&#47;packaging&#47;packaged.test.cjs</code> | 1 | 1 |
+| <code>tests&#47;test&#95;guided&#95;setup.py</code> | 255 | 0 |
+
 ### 2026-10-08 · &#91;Windows Desktop&#93; Add installer, Ollama startup and custom titlebar (&#35;32)
 
 Commit: [37deeea6abfc7e1dc5b68d239f7e6e987bf42ffb](https://github.com/YoungJibbit95/YJarvis/commit/37deeea6abfc7e1dc5b68d239f7e6e987bf42ffb)
@@ -733,4 +768,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [37deeea6abfc](https://github.com/YoungJibbit95/YJarvis/commit/37deeea6abfc7e1dc5b68d239f7e6e987bf42ffb).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [2537e9362f2a](https://github.com/YoungJibbit95/YJarvis/commit/2537e9362f2aeb97b3a07e80fb11f9156a56b994).
