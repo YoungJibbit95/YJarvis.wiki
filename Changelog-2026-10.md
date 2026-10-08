@@ -2,6 +2,19 @@
 
 # Changelog 2026-10
 
+### 2026-10-08 · feat(providers): add isolated Windows semantic clipboard writing (&#35;29)
+
+Commit: [b18434105376993978411d29e6b5ba40da4b14a6](https://github.com/YoungJibbit95/YJarvis/commit/b18434105376993978411d29e6b5ba40da4b14a6)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 6 | 6 |
+| <code>CONTRIBUTING.md</code> | 7 | 7 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;providers&#47;windows&#47;clipboard&#95;write.py</code> | 112 | 0 |
+| <code>docs&#47;architecture&#47;windows-clipboard-write-provider.md</code> | 126 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 62 | 1 |
+| <code>tests&#47;test&#95;windows&#95;clipboard&#95;write&#95;provider.py</code> | 383 | 0 |
+
 ### 2026-10-08 · docs: reflect merged isolated Windows clipboard-read provider (&#35;28)
 
 Commit: [1cf5d54e06a227d211fe98a41061bb1368d3274a](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a)
@@ -642,4 +655,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [b18434105376](https://github.com/YoungJibbit95/YJarvis/commit/b18434105376993978411d29e6b5ba40da4b14a6).
