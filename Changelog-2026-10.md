@@ -2,6 +2,27 @@
 
 # Changelog 2026-10
 
+### 2026-10-08 · feat(setup): add cross-platform base installers without models (&#35;30)
+
+Commit: [013c5a0347c3843b260c9e4463898360a2062397](https://github.com/YoungJibbit95/YJarvis/commit/013c5a0347c3843b260c9e4463898360a2062397)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.gitattributes</code> | 3 | 0 |
+| <code>.gitignore</code> | 1 | 0 |
+| <code>README.md</code> | 14 | 1 |
+| <code>docs&#47;development.md</code> | 6 | 1 |
+| <code>setup&#47;README.md</code> | 163 | 0 |
+| <code>setup&#47;activate.ps1</code> | 9 | 0 |
+| <code>setup&#47;activate.sh</code> | 9 | 0 |
+| <code>setup&#47;common.sh</code> | 37 | 0 |
+| <code>setup&#47;install&#95;dependencies.py</code> | 65 | 0 |
+| <code>setup&#47;linux.sh</code> | 79 | 0 |
+| <code>setup&#47;macos.sh</code> | 37 | 0 |
+| <code>setup&#47;windows.bat</code> | 9 | 0 |
+| <code>setup&#47;windows.ps1</code> | 145 | 0 |
+| <code>tests&#47;test&#95;bootstrap&#95;installers.py</code> | 179 | 0 |
+
 ### 2026-10-08 · feat(providers): add isolated Windows semantic clipboard writing (&#35;29)
 
 Commit: [b18434105376993978411d29e6b5ba40da4b14a6](https://github.com/YoungJibbit95/YJarvis/commit/b18434105376993978411d29e6b5ba40da4b14a6)
@@ -655,4 +676,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [b18434105376](https://github.com/YoungJibbit95/YJarvis/commit/b18434105376993978411d29e6b5ba40da4b14a6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [013c5a0347c3](https://github.com/YoungJibbit95/YJarvis/commit/013c5a0347c3843b260c9e4463898360a2062397).
