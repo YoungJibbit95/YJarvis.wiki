@@ -48,9 +48,9 @@ Das Cross-Platform-Addendum fordert separate STT-/TTS-/Playback-Grenzen und
 ehrliche Windows-Tests. Subsekundenwerte im Architekturplan sind Messziele,
 keine heute erreichten Performance-Angaben.
 
-Quelle: [audio.py](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/audio.py),
-[README-Sprachmodus](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/README.md), [Roadmap](https://github.com/YoungJibbit95/YJarvis/wiki/Roadmap).
+Quelle: [audio.py](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/audio.py),
+[README-Sprachmodus](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/README.md), [Roadmap](https://github.com/YoungJibbit95/YJarvis/wiki/Roadmap).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

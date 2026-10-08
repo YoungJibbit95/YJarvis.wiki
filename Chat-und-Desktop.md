@@ -42,11 +42,11 @@ Eine erkannte Legacy-Tool-Aktion wartet auf eine explizite Entscheidung. Ein
 gelernter Trigger oder eine erfolgreiche frühere Ausführung ersetzt keine
 Freigabe. Gruppierte Plan-Freigaben und Inline-Consent sind Architekturziele.
 
-Quellen: [TurnEngine](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/turn-engine-shell.md),
-[Routing](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/deterministic-routing-stages.md),
-[Shell](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/product-application-shell.md),
-[UI-Fundament](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/product-experience-foundations.md).
+Quellen: [TurnEngine](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/turn-engine-shell.md),
+[Routing](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/deterministic-routing-stages.md),
+[Shell](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/product-application-shell.md),
+[UI-Fundament](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/product-experience-foundations.md).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

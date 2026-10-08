@@ -15,14 +15,14 @@
 | macOS | Apple Silicon als Projektziel | bestehende native Legacy-Integrationen |
 | Linux | Ubuntu 24.04 in CI | Headless-Checks, kein bestätigtes Desktop-Release |
 
-Quellen: [.python-version](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/.python-version), [.nvmrc](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/.nvmrc),
-[CI](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/.github/workflows/ci.yml). Upstream-Versionen ändern die
+Quellen: [.python-version](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/.python-version), [.nvmrc](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/.nvmrc),
+[CI](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/.github/workflows/ci.yml). Upstream-Versionen ändern die
 Projektvorgabe nicht automatisch. Node 24/26 oder die neueste Python-Version sind
 kein Ersatz für die dokumentierte Testbasis.
 
 ## Python-Pakete
 
-Direkte Runtime-Pins aus [requirements.txt](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/requirements.txt):
+Direkte Runtime-Pins aus [requirements.txt](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/requirements.txt):
 
 | Paket | Pin | Verantwortung |
 |---|---|---|
@@ -44,7 +44,7 @@ Runtime-Pins stehen zusätzlich in `apps/agent/pyproject.toml` und müssen synch
 ## JavaScript-Pakete
 
 Die exakte aufgelöste Abhängigkeitsstruktur steht im
-[package-lock.json](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/package-lock.json); mit `npm ci` installieren.
+[package-lock.json](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/package-lock.json); mit `npm ci` installieren.
 Die Desktop-Manifeste erlauben unter anderem React/React DOM `^18.3.1`, Electron
 `^33.2.1`, TypeScript `^5.6.2`, Vite `^5.4.8` und das React-Plugin `^4.3.1`.
 `@jarvis/shared-types` ist ein lokales Workspace-Paket. Manifestbereiche sind
@@ -78,4 +78,4 @@ Die Homebrew-Formel heißt inzwischen `whisper.cpp` (früher `whisper-cpp`).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

@@ -2,9 +2,9 @@
 
 # Tools und Integrationen
 
-Die aktive [Legacy-Registry](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/tools/registry.py)
+Die aktive [Legacy-Registry](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/tools/registry.py)
 registriert 18 Tools. Alle verlangen Freigabe. Die semantischen Namen im
-[V2-Katalog](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/domain/capability_catalog.py)
+[V2-Katalog](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/domain/capability_catalog.py)
 sind Migrationsmetadaten; API-/DB-/Planner-Namen werden dadurch nicht umbenannt.
 
 ## Browser, Apps, Launcher, Zwischenablage
@@ -23,7 +23,22 @@ Capability `url.open` und validierte HTTP(S)-Eingaben an. Die native Grenze ist
 `os.startfile`, ohne Shell-Interpolation. Die Rückgabe sagt lediglich, dass der
 native Aufruf zurückkehrte; sie prüft weder Browserstart noch geladenen Inhalt.
 Der Provider wird nicht produktiv registriert und nicht an den Planner angehängt.
-Windows Clipboard/App-Provider und deren Adapter sind hier noch geplant.
+
+Der gemergte `WindowsClipboardReadProvider` nimmt nur `clipboard.read` mit dem
+bestehenden leeren Input-Vertrag an. Er liest `CF_UNICODETEXT` über eine lazy
+ctypes/Win32-Grenze; Lesen, Lock und Cleanup laufen auf einem Worker-Thread.
+Die Kopie ist auf die native Allocation begrenzt und wird bis zum ersten
+ausgerichteten UTF-16-NUL strikt decodiert. Kein verfügbares Unicode-Format und
+leerer Text ergeben beide `text=""`; API-/Unicode-/Cleanup-Fehler werden
+nicht als leerer Erfolg ausgegeben. Text wird weder normalisiert noch gekürzt.
+
+Es gibt keine Längenkappe, Retry-/Timeout-Policy oder Abbruchgarantie für einen
+bereits laufenden nativen Read. Clipboard-Inhalte werden nicht gecacht.
+Tests verwenden ausschließlich test-eigene Puffer/Mocks, kein Host-Clipboard.
+
+Explizite Registrierung könnte den Provider im isolierten Runtime-Kernel verfügbar
+machen; Import/Instantiation alleine tun das nicht. Der aktive Chat-/Planner-Pfad
+bleibt unverändert. Clipboard-Schreiben, Apps und Produktionsadapter sind geplant.
 
 ## Produktivität und Kommunikation
 
@@ -62,12 +77,13 @@ fachlich abgesichert sind. Keine Rollback-/Dry-Run-Zusage ableiten.
 deren simulierten Zustand mit `toggle`, `turn_on` oder `turn_off`. Dies steuert
 keine tatsächlichen Geräte und ist keine Home-Assistant-Verbindung.
 
-Quellen: [System-Tools](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/tools/system_tools.py),
-[AppleScript](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/tools/applescript_tools.py),
-[Dateien](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/tools/file_tools.py),
-[Stub](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/smarthome.py),
-[Windows URL](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/windows-url-provider.md).
+Quellen: [System-Tools](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/tools/system_tools.py),
+[AppleScript](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/tools/applescript_tools.py),
+[Dateien](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/tools/file_tools.py),
+[Stub](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/smarthome.py),
+[Windows URL](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/windows-url-provider.md),
+[Windows Clipboard Read](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/windows-clipboard-read-provider.md).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

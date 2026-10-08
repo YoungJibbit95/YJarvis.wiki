@@ -22,6 +22,8 @@ Commitbeschreibungen und Dateiänderungen: [Changelog](https://github.com/YoungJ
 | YJUX-02C1 · #22 | Basis-Hardwareprofil | OS/Architektur/CPU/RAM/Storage, keine GPU/Benchmarks |
 | YJW-01A · #23 | Windows HTTP(S)-URL-Provider | `os.startfile` ohne Shell; nicht im Chat aktiviert |
 | YJUX-02C2A · #24 | native Windows-DXGI-Adapter im Setup | dedizierte Speicherwerte/Shared-Memory-Obergrenze, keine Benchmarks oder Modelltauglichkeit |
+| YJW-01B · #25 | lesender Windows-Unicode-Clipboard-Provider | isolierte Win32-Grenze mit begrenzter Allocation-Kopie und Cleanup; keine Produktionsverdrahtung |
+| Dokumentation · #26 | kategorisiertes technisches Wiki und vollständiger Commit-Changelog | erste Veröffentlichung auf main erfolgreich; Git-Nachweise automatisch, fachliche Texte reviewbar gepflegt |
 
 ## 2026-10-07
 
@@ -55,7 +57,8 @@ Architekturbaseline: `dea0e9e6a266584e9c8efaf53dd82138aecbd662`.
 
 ## Noch nicht veröffentlicht
 
-Lokale Clipboard-Arbeit ist nicht Teil des geprüften Stands.
+Clipboard-Schreiben, Apps-Provider und Produktionsadapter sind nicht Teil des
+geprüften Stands. Clipboard-Lesen aus #25 bleibt ein isolierter Baustein.
 Neue Freigaben nur vom Nutzer; siehe [Roadmap](https://github.com/YoungJibbit95/YJarvis/wiki/Roadmap).
 Prüfungen und Integrationsbelege müssen pro PR gelesen werden; diese Seite
 behauptet keine pauschalen manuellen Audio-/macOS-Testergebnisse.
@@ -64,4 +67,4 @@ PR-Nachweise: [gemergte PRs](https://github.com/YoungJibbit95/YJarvis/pulls?q=is
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

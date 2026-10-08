@@ -15,7 +15,8 @@ Integrationstestbescheinigung.
 | Setup/Katalog/Hardwarebasis | integriert, lesend | integriert, plattformbedingte Werte | integriert, Headless-Tests |
 | Grafikadapter-Abfrage | integrierte DXGI-Beschreibungen, keine Beschleunigungszusage | ausdrücklich unsupported | ausdrücklich unsupported |
 | URL öffnen | isolierter Provider gemergt, nicht im Chat verdrahtet | aktiver Legacy-`open`-Pfad | kein veröffentlichter nativer Provider |
-| Apps/Clipboard/Raycast | keine produktive Provider-Parität | Legacy; Raycast optional | keine Paritätszusage |
+| Clipboard lesen | isolierter Win32-Provider gemergt, nicht im Chat verdrahtet | Legacy `pbpaste` | kein veröffentlichter nativer Provider |
+| Apps/Clipboard schreiben/Raycast | keine produktive Provider-Parität | Legacy; Raycast optional | keine Paritätszusage |
 | Kalender/Notizen/Mail etc. | keine native Implementierungszusage | Legacy-AppleScript | keine native Implementierung |
 | Dateimutationen | keine Freigabe breiter Windows-Mutation | Legacy-Pfadregeln | bestehender Python-Code, keine Desktop-Zusage |
 | STT/TTS/Playback | native Audioparität unbestätigt | Legacy vorhanden; manuell zu testen | Importtests benötigen Bibliotheken; keine Audio-Zusage |
@@ -32,8 +33,8 @@ URL/Apps/Clipboard, lokale STT/TTS/Wiedergabe, plattformsichere Dateien und
 ActionPlan/Policy/Memory/Routines. Native Produktivitätsintegrationen können
 optional oder ausdrücklich unsupported bleiben. Raycast bleibt ein macOS-Extra.
 
-Quelle: [Cross-Platform-Addendum](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/02_WINDOWS_CROSS_PLATFORM_ARCHITECTURE_ADDENDUM.md).
+Quelle: [Cross-Platform-Addendum](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/02_WINDOWS_CROSS_PLATFORM_ARCHITECTURE_ADDENDUM.md).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

@@ -5,7 +5,7 @@
 Standard: `http://127.0.0.1:8787`, WebSocket `ws://127.0.0.1:8787`.
 Im laufenden Agenten liefert `/docs` die FastAPI-OpenAPI-Ansicht, `/openapi.json`
 deren Schema. Aktuelle produktive DTOs stehen in
-[schemas.py](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/schemas.py);
+[schemas.py](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/schemas.py);
 Domain-V2-Verträge ersetzen sie noch nicht. Dies ist eine lokale
 Entwicklungs-API, kein bestätigter abgesicherter öffentlicher Dienst.
 
@@ -44,10 +44,10 @@ Die endgültige Antwort kann über WebSocket-Ereignisse kommen; ein erfolgreiche
 Chat-HTTP-Aufruf alleine beweist keinen vollständigen Antwortstream.
 Tool-Freigaben nicht als generischen Smoke-Test automatisch genehmigen.
 
-Quellen: [main.py](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/main.py),
-[setup_api.py](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/setup_api.py),
+Quellen: [main.py](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/main.py),
+[setup_api.py](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/setup_api.py),
 [Setup](https://github.com/YoungJibbit95/YJarvis/wiki/Setup).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

@@ -37,8 +37,9 @@ stehen getrennt von den laufenden Wire-/DB-Namen.
 Der semantische `ToolRuntime`-Kernel kann explizit injizierte Provider aufrufen
 und Ein-/Ausgaben validieren. Die Provider-Registry unterscheidet bekannte Specs
 von explizit verfügbar gemachten Providern. Es gibt keine automatische
-Registrierung bei Import. Der Windows-URL-Provider ist ein solcher isolierter
-Baustein. Kernel/Registry/Provider sind kein neuer produktiver Ausführungspfad.
+Registrierung bei Import. Die Windows-Provider für URL-Öffnen und Clipboard-Lesen
+sind solche isolierten Bausteine. Beide werden nur durch explizite Registrierung
+verfügbar. Kernel/Registry/Provider sind kein neuer produktiver Ausführungspfad.
 Timeout-Metadaten werden dabei noch nicht erzwungen; Policy, Observations,
 Execution-Persistenz und Events folgen später.
 
@@ -57,12 +58,12 @@ OS-neutral. Datenmigration, Safety-Änderungen, Mehrschritt-Ausführung und Audi
 werden jeweils separat reviewt. Das Diagramm ist das Ziel, kein Ist-Diagramm.
 
 Architekturentscheidungen und Nachweise:
-[Index](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/README.md),
-[Domain](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/domain-contracts-v2.md),
-[Persistenz](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/persistence-migrations.md),
-[Kernel](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/semantic-tool-runtime-kernel.md),
-[Registry](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/capability-provider-registry.md).
+[Index](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/README.md),
+[Domain](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/domain-contracts-v2.md),
+[Persistenz](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/persistence-migrations.md),
+[Kernel](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/semantic-tool-runtime-kernel.md),
+[Registry](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/capability-provider-registry.md).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

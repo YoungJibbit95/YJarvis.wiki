@@ -2,6 +2,55 @@
 
 # Changelog 2026-10
 
+### 2026-10-08 · docs: reflect merged isolated Windows clipboard-read provider (&#35;28)
+
+Commit: [1cf5d54e06a227d211fe98a41061bb1368d3274a](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>docs&#47;wiki&#47;README.md</code> | 14 | 2 |
+| <code>docs&#47;wiki&#47;metadata.json</code> | 1 | 1 |
+| <code>docs&#47;wiki&#47;pages&#47;Architektur.md</code> | 3 | 2 |
+| <code>docs&#47;wiki&#47;pages&#47;Funktionen.md</code> | 2 | 1 |
+| <code>docs&#47;wiki&#47;pages&#47;Plattformstatus.md</code> | 2 | 1 |
+| <code>docs&#47;wiki&#47;pages&#47;Release-Notes.md</code> | 4 | 1 |
+| <code>docs&#47;wiki&#47;pages&#47;Roadmap.md</code> | 5 | 5 |
+| <code>docs&#47;wiki&#47;pages&#47;Tools-und-Integrationen.md</code> | 18 | 2 |
+
+### 2026-10-08 · &#91;YJUX-V01&#93; Restore Jarvis visual identity and core product experience (&#35;27)
+
+Commit: [71d7bbc6c550e0c85decab98dffdb055ee3b4200](https://github.com/YoungJibbit95/YJarvis/commit/71d7bbc6c550e0c85decab98dffdb055ee3b4200)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; feat(ui): restore Jarvis presence and product identity
+
+&#42; fix(desktop): keep connection and action failures visible</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 2 | 2 |
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 253 | 232 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;ActionReview.tsx</code> | 38 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;AppFeedback.tsx</code> | 34 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;AppShell.tsx</code> | 9 | 10 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;InterfaceIcon.tsx</code> | 9 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;PresenceStage.tsx</code> | 41 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;app-shell.css</code> | 60 | 232 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;presence.css</code> | 62 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;design-system&#47;tokens.css</code> | 38 | 30 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;AcceleratorProfileView.tsx</code> | 1 | 1 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;ModelCatalogBrowser.tsx</code> | 13 | 6 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupGate.tsx</code> | 25 | 15 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;setup.css</code> | 112 | 103 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 200 | 896 |
+| <code>docs&#47;architecture&#47;yjarvis-ui-vision.md</code> | 181 | 0 |
+| <code>tests&#47;desktop&#47;accelerator-profile.test.cjs</code> | 1 | 1 |
+| <code>tests&#47;desktop&#47;load-setup.cjs</code> | 2 | 2 |
+| <code>tests&#47;desktop&#47;product-presentation.test.cjs</code> | 225 | 0 |
+
 ### 2026-10-08 · &#91;Docs&#93; Establish technical wiki and automatic commit changelog (&#35;26)
 
 Commit: [7419614bfa3ce97e038db9c0bec06f24c5b3acb6](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6)
@@ -593,4 +642,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

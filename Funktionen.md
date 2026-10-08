@@ -15,7 +15,7 @@ Stand dieser Einordnung ist der fachlich geprüfte Commit in der Fußzeile.
 | Windows-Grafikadapter | DXGI-Beschreibungen, dedizierter Speicher, Shared-Memory-Limit, Klassifikation | integriert, lesend; kein Nachweis verfügbarer KI-Beschleunigung |
 | Sprache | Mikrofonsegmentierung, Whisper-STT, Piper/`say`-TTS, Text-only, Echo-Unterdrückung | Legacy; macOS-Pfad, Windows-Audio unbestätigt |
 | Apps/Browser | URL/App-Öffnen, Raycast öffnen/Kommandos | native Legacy-macOS-Tools mit Freigabe |
-| Zwischenablage | Text lesen und ersetzen | Legacy `pbpaste`/`pbcopy`; Windows noch nicht veröffentlicht |
+| Zwischenablage | Text lesen und ersetzen | Legacy `pbpaste`/`pbcopy`; keine produktive Windows-Verdrahtung |
 | Produktivität | Erinnerungen, Kalender, Notizen, Mailentwurf, Nachrichten, Kontakte, Musik | AppleScript/macOS; keine Windows-Parität |
 | Dateien | Text lesen, überschreiben, anhängen | Legacy mit erlaubten Pfaden; keine Windows-Mutationsfreigabe |
 | Lernen | explizite Trigger, gespeicherte Einzelaktionen, Erfolgs-/Latenzstatistik | Legacy; keine allgemeinen autonomen Lernprozesse |
@@ -26,6 +26,7 @@ Stand dieser Einordnung ist der fachlich geprüfte Commit in der Fußzeile.
 | V2-Verträge | Turn, Action, Plan, PolicyDecision, Observation, typed ToolSpec/Inputs/Outputs | isolierte Domain-Verträge; kein neuer Produktions-Wire-Vertrag |
 | V2-Runtime | semantischer Katalog, Runtime-Kernel, explizite Provider-Registry | isoliert; keine Auto-Discovery, Timeout-Enforcement oder Policy |
 | Windows URL-Provider | typisierte HTTP(S)-Übergabe an `os.startfile` | isoliert; kein Browser-Ladebeweis, keine Chat-Freischaltung |
+| Windows Clipboard-Read-Provider | Unicode-Text über eine lesende Win32-Grenze | isoliert; kein Clipboard-Schreiben, keine Chat-Freischaltung |
 
 Mehr Details: [Chat/Desktop](https://github.com/YoungJibbit95/YJarvis/wiki/Chat-und-Desktop),
 [Tools](https://github.com/YoungJibbit95/YJarvis/wiki/Tools-und-Integrationen), [Sprache](https://github.com/YoungJibbit95/YJarvis/wiki/Sprache-und-Audio),
@@ -35,4 +36,4 @@ ausgeführte native Integration.
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

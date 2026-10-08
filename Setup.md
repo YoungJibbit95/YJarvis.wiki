@@ -72,18 +72,18 @@ Eine `.env`-Datei wird von den npm-Startbefehlen **nicht automatisch geladen**.
 | `JARVIS_TMP_MAX_AGE_SECONDS` | Tempfile-Alter; `43200` im Beispiel |
 
 Weitere Whisper-Decoding-/Piper-Prosodieparameter stehen in
-[.env.example](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/.env.example) und
-[audio.py](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/apps/agent/jarvis_agent/audio.py).
+[.env.example](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/.env.example) und
+[audio.py](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/apps/agent/jarvis_agent/audio.py).
 Beispielwerte sind keine Aussage darüber, dass eine kopierte `.env` wirksam ist.
 Auf Windows Overrides explizit über `$env:NAME = 'Wert'` setzen. Die API nicht
 ohne eine separat geprüfte Sicherheitskonfiguration ins Netzwerk exponieren.
 
-Quellen: [Readiness](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/setup-readiness.md),
-[Katalog](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/model-catalog.md),
-[Browser](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/model-catalog-browser.md),
-[Hardware](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/baseline-hardware-profile.md),
-[Windows-Adapter](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/windows-accelerator-profile.md).
+Quellen: [Readiness](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/setup-readiness.md),
+[Katalog](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/model-catalog.md),
+[Browser](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/model-catalog-browser.md),
+[Hardware](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/baseline-hardware-profile.md),
+[Windows-Adapter](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/windows-accelerator-profile.md).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).

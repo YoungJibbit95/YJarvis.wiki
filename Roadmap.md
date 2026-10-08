@@ -24,10 +24,10 @@ werden; vorhandene Metadaten allein erzwingen sie nicht.
 
 ## Plattformprovider und native Parität
 
-Nach dem isolierten Windows-URL-Fundament sind weitere Provider für Apps,
-Clipboard und später Dateien vorgesehen. YJW-01B/weitere Windows-Teilzyklen
-sind gesonderte Freigaben, keine automatische Fortsetzung. Windows-Dateipolicy
-muss vor Dateimutationen sicher sein. Native Produktivität darf über sichere
+Windows-URL-Öffnen (YJW-01A) und Clipboard-Lesen (YJW-01B) sind isoliert gemergt.
+Weitere Provider für Apps, Clipboard-Schreiben und später Dateien sowie ihre
+Produktionsadapter benötigen gesonderte Freigaben, keine automatische Fortsetzung.
+Windows-Dateipolicy muss vor Dateimutationen sicher sein. Native Produktivität darf über sichere
 lokale/optionale Provider angeboten oder explizit unsupported bleiben;
 Pflicht-Cloudintegration ist kein Paritätsziel. Raycast bleibt optional/macOS.
 
@@ -65,13 +65,13 @@ Nutzerdaten außerhalb des App-Pakets und Upgrade-/Restore-Prüfungen.
 Ein Vite-Build ist noch kein paketiertes Release.
 
 Bereits gemergte Fundamente YJ2-00–04, 05A/B1/B2/B3/C1/C2, YJW-00A/B/B.1,
-YJW-01A und YJUX-00A/B/01A/02A/B/C1/C2A sind in
+YJW-01A/B und YJUX-00A/B/01A/02A/B/C1/C2A sind in
 [Release Notes](https://github.com/YoungJibbit95/YJarvis/wiki/Release-Notes) eingeordnet. „Gemergt“ ist ein Git-Fakt,
 keine Aussage über eine hier nicht nachgewiesene externe Abnahme.
 
-Quelle: [gesamter Architekturplan](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/YJarvis_V2_Architecture_and_Browser_Agent_Master_Prompt.md),
-[Plattform-Addendum](https://github.com/YoungJibbit95/YJarvis/blob/da5bd07a9836b53461161bb7747fa26ed83fc32a/docs/architecture/02_WINDOWS_CROSS_PLATFORM_ARCHITECTURE_ADDENDUM.md).
+Quelle: [gesamter Architekturplan](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/YJarvis_V2_Architecture_and_Browser_Agent_Master_Prompt.md),
+[Plattform-Addendum](https://github.com/YoungJibbit95/YJarvis/blob/7419614bfa3ce97e038db9c0bec06f24c5b3acb6/docs/architecture/02_WINDOWS_CROSS_PLATFORM_ARCHITECTURE_ADDENDUM.md).
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [1cf5d54e06a2](https://github.com/YoungJibbit95/YJarvis/commit/1cf5d54e06a227d211fe98a41061bb1368d3274a).
