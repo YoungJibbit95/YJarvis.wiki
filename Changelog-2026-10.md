@@ -1,0 +1,596 @@
+<!-- YJarvis managed wiki page; edit docs/wiki/pages in the application repository. -->
+
+# Changelog 2026-10
+
+### 2026-10-08 · &#91;Docs&#93; Establish technical wiki and automatic commit changelog (&#35;26)
+
+Commit: [7419614bfa3ce97e038db9c0bec06f24c5b3acb6](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; docs: establish reviewed technical wiki and commit changelog
+
+&#42; ci: fetch complete history for documentation ledger tests
+
+&#42; fix(docs): keep commit prose inert during wiki validation</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 4 | 0 |
+| <code>.github&#47;workflows&#47;wiki-documentation.yml</code> | 97 | 0 |
+| <code>docs&#47;development.md</code> | 10 | 0 |
+| <code>docs&#47;wiki&#47;README.md</code> | 75 | 0 |
+| <code>docs&#47;wiki&#47;metadata.json</code> | 5 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;API.md</code> | 47 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Architektur.md</code> | 62 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Chat-und-Desktop.md</code> | 46 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Dependencies.md</code> | 75 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Dokumentationspflege.md</code> | 63 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Entwicklung.md</code> | 66 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Funktionen.md</code> | 32 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Gedaechtnis-und-Routinen.md</code> | 40 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Home.md</code> | 50 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Installation-Windows.md</code> | 86 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Installation-macOS.md</code> | 73 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Plattformstatus.md</code> | 33 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Release-Notes.md</code> | 61 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Roadmap.md</code> | 71 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Setup.md</code> | 83 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Sicherheit-und-Daten.md</code> | 51 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Sprache-und-Audio.md</code> | 50 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Tools-und-Integrationen.md</code> | 67 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Troubleshooting.md</code> | 35 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;YJarvis-Documentation-and-Wiki.md</code> | 36 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;&#95;Footer.md</code> | 4 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;&#95;Sidebar.md</code> | 32 | 0 |
+| <code>scripts&#47;build&#95;wiki.py</code> | 154 | 0 |
+| <code>tests&#47;documentation&#47;test&#95;wiki&#95;builder.py</code> | 97 | 0 |
+
+### 2026-10-08 · feat(providers): add isolated Windows semantic clipboard reading (&#35;25)
+
+Commit: [9d56454027570d9f338073d349a66a2b0b7a64fe](https://github.com/YoungJibbit95/YJarvis/commit/9d56454027570d9f338073d349a66a2b0b7a64fe)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 6 | 6 |
+| <code>CONTRIBUTING.md</code> | 7 | 7 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;providers&#47;windows&#47;clipboard&#95;read.py</code> | 96 | 0 |
+| <code>docs&#47;architecture&#47;windows-clipboard-read-provider.md</code> | 100 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 56 | 1 |
+| <code>tests&#47;test&#95;windows&#95;clipboard&#95;provider.py</code> | 318 | 0 |
+
+### 2026-10-08 · feat(setup): add read-only Windows accelerator profile (&#35;24)
+
+Commit: [da5bd07a9836b53461161bb7747fa26ed83fc32a](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 2 | 2 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;accelerator&#95;profile.py</code> | 28 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;accelerators.py</code> | 105 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;api.py</code> | 7 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;api.ts</code> | 7 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;AcceleratorProfileView.tsx</code> | 55 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;HardwareProfileView.tsx</code> | 2 | 1 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;acceleratorProfile.ts</code> | 41 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;setup.css</code> | 5 | 0 |
+| <code>docs&#47;architecture&#47;windows-accelerator-profile.md</code> | 142 | 0 |
+| <code>tests&#47;desktop&#47;accelerator-profile.test.cjs</code> | 72 | 0 |
+| <code>tests&#47;desktop&#47;hardware-profile.test.cjs</code> | 1 | 1 |
+| <code>tests&#47;test&#95;accelerator&#95;profile.py</code> | 264 | 0 |
+
+### 2026-10-08 · feat(providers): add isolated Windows semantic URL opening (&#35;23)
+
+Commit: [bd1f92d671ec43957e52c51ea3b673ea53ed549d](https://github.com/YoungJibbit95/YJarvis/commit/bd1f92d671ec43957e52c51ea3b673ea53ed549d)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 7 | 7 |
+| <code>CONTRIBUTING.md</code> | 10 | 10 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;providers&#47;&#95;&#95;init&#95;&#95;.py</code> | 1 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;providers&#47;windows&#47;&#95;&#95;init&#95;&#95;.py</code> | 1 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;providers&#47;windows&#47;url&#95;open.py</code> | 27 | 0 |
+| <code>docs&#47;architecture&#47;windows-url-provider.md</code> | 86 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 59 | 5 |
+| <code>tests&#47;test&#95;windows&#95;url&#95;provider.py</code> | 167 | 0 |
+
+### 2026-10-08 · feat(setup): add read-only baseline hardware profile (&#35;22)
+
+Commit: [e79893fd17bd4fe967b9a31873d9744d7d050e76](https://github.com/YoungJibbit95/YJarvis/commit/e79893fd17bd4fe967b9a31873d9744d7d050e76)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 4 | 4 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;hardware&#95;profile.py</code> | 20 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;main.py</code> | 1 | 1 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;api.py</code> | 8 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;hardware.py</code> | 105 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;api.ts</code> | 7 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;HardwareProfileView.tsx</code> | 57 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupGate.tsx</code> | 2 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupStatusView.tsx</code> | 2 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;hardwareProfile.ts</code> | 34 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;setup.css</code> | 8 | 0 |
+| <code>docs&#47;architecture&#47;baseline-hardware-profile.md</code> | 127 | 0 |
+| <code>tests&#47;desktop&#47;hardware-profile.test.cjs</code> | 65 | 0 |
+| <code>tests&#47;desktop&#47;load-setup.cjs</code> | 17 | 0 |
+| <code>tests&#47;desktop&#47;model-catalog.test.cjs</code> | 1 | 14 |
+| <code>tests&#47;test&#95;hardware&#95;profile.py</code> | 206 | 0 |
+
+### 2026-10-08 · feat(runtime): add semantic provider registry and availability (&#35;21)
+
+Commit: [16f4be575a627edcc0084541e36a56be77a21d69](https://github.com/YoungJibbit95/YJarvis/commit/16f4be575a627edcc0084541e36a56be77a21d69)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 6 | 6 |
+| <code>CONTRIBUTING.md</code> | 10 | 10 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;provider&#95;registry.py</code> | 51 | 0 |
+| <code>docs&#47;architecture&#47;capability-provider-registry.md</code> | 75 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 32 | 13 |
+| <code>tests&#47;test&#95;provider&#95;registry.py</code> | 194 | 0 |
+
+### 2026-10-08 · feat(setup): add read-only model catalog browser (&#35;20)
+
+Commit: [28c30f6f460076e4f5f0c049b256a53a0541288b](https://github.com/YoungJibbit95/YJarvis/commit/28c30f6f460076e4f5f0c049b256a53a0541288b)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 4 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;api.py</code> | 6 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;api.ts</code> | 7 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;ModelCatalogBrowser.tsx</code> | 82 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupGate.tsx</code> | 2 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupStatusView.tsx</code> | 2 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;modelCatalog.ts</code> | 85 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;setup.css</code> | 18 | 0 |
+| <code>docs&#47;architecture&#47;model-catalog-browser.md</code> | 103 | 0 |
+| <code>tests&#47;desktop&#47;model-catalog.test.cjs</code> | 100 | 0 |
+| <code>tests&#47;test&#95;model&#95;catalog&#95;api.py</code> | 54 | 0 |
+
+### 2026-10-08 · feat(runtime): add isolated semantic tool execution kernel (&#35;19)
+
+Commit: [ac5b73d59513d8835cc59f495c8931d99a62d0cb](https://github.com/YoungJibbit95/YJarvis/commit/ac5b73d59513d8835cc59f495c8931d99a62d0cb)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 7 | 5 |
+| <code>CONTRIBUTING.md</code> | 10 | 8 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;tool&#95;runtime.py</code> | 38 | 0 |
+| <code>docs&#47;architecture&#47;semantic-tool-runtime-kernel.md</code> | 71 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 82 | 15 |
+| <code>tests&#47;test&#95;tool&#95;runtime.py</code> | 157 | 0 |
+
+### 2026-10-08 · feat(setup): introduce curated offline model catalog (&#35;17)
+
+Commit: [210da7cd5f3f104af40ef07a24c9aba0564a4f32](https://github.com/YoungJibbit95/YJarvis/commit/210da7cd5f3f104af40ef07a24c9aba0564a4f32)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;bundled&#95;model&#95;catalog.py</code> | 75 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;model&#95;catalog.py</code> | 109 | 0 |
+| <code>docs&#47;architecture&#47;model-catalog.md</code> | 148 | 0 |
+| <code>tests&#47;test&#95;model&#95;catalog.py</code> | 197 | 0 |
+
+### 2026-10-08 · refactor(domain): establish semantic capability catalog lookup (&#35;18)
+
+Commit: [b275eb6c52250d6f76246da58695a5dd709d21d6](https://github.com/YoungJibbit95/YJarvis/commit/b275eb6c52250d6f76246da58695a5dd709d21d6)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 5 | 4 |
+| <code>CONTRIBUTING.md</code> | 8 | 8 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;capability&#95;catalog.py</code> | 55 | 23 |
+| <code>docs&#47;architecture&#47;semantic-capability-catalog.md</code> | 65 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 6 | 3 |
+| <code>tests&#47;test&#95;capability&#95;catalog.py</code> | 65 | 1 |
+
+### 2026-10-08 · feat(setup): add read-only readiness inspection and first-run gate (&#35;15)
+
+Commit: [b553e44a52d37d37ec6a2bb0baae64f366c0ee44](https://github.com/YoungJibbit95/YJarvis/commit/b553e44a52d37d37ec6a2bb0baae64f366c0ee44)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;main.py</code> | 2 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;api.py</code> | 24 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;readiness.py</code> | 112 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 40 | 12 |
+| <code>apps&#47;desktop&#47;src&#47;api.ts</code> | 11 | 2 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;AppShell.tsx</code> | 8 | 4 |
+| <code>apps&#47;desktop&#47;src&#47;main.tsx</code> | 2 | 2 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupGate.tsx</code> | 71 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;SetupStatusView.tsx</code> | 58 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;setup.css</code> | 76 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;types.ts</code> | 35 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 1 | 0 |
+| <code>docs&#47;architecture&#47;setup-readiness.md</code> | 130 | 0 |
+| <code>tests&#47;test&#95;setup&#95;readiness.py</code> | 193 | 0 |
+
+### 2026-10-08 · feat(domain): add typed capability output contracts (&#35;16)
+
+Commit: [eab13268f3358576741115a97b310be6b277d415](https://github.com/YoungJibbit95/YJarvis/commit/eab13268f3358576741115a97b310be6b277d415)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 4 | 4 |
+| <code>CONTRIBUTING.md</code> | 8 | 8 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;capability&#95;catalog.py</code> | 27 | 22 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;tool&#95;outputs.py</code> | 51 | 0 |
+| <code>docs&#47;architecture&#47;semantic-tool-spec.md</code> | 3 | 2 |
+| <code>docs&#47;architecture&#47;typed-tool-inputs.md</code> | 3 | 0 |
+| <code>docs&#47;architecture&#47;typed-tool-outputs.md</code> | 107 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 8 | 2 |
+| <code>tests&#47;domain&#47;test&#95;tool&#95;outputs.py</code> | 101 | 0 |
+| <code>tests&#47;fixtures&#47;tool&#95;contract&#95;baseline&#95;05b1.json</code> | 43 | 0 |
+| <code>tests&#47;fixtures&#47;tool&#95;outputs.json</code> | 20 | 0 |
+| <code>tests&#47;test&#95;capability&#95;catalog.py</code> | 30 | 1 |
+
+### 2026-10-08 · feat(domain): add typed capability input contracts (&#35;13)
+
+Commit: [a79cc256ae0d4bc2df4f0a631812f5a1f7d83b97](https://github.com/YoungJibbit95/YJarvis/commit/a79cc256ae0d4bc2df4f0a631812f5a1f7d83b97)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 4 | 4 |
+| <code>CONTRIBUTING.md</code> | 8 | 8 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;capability&#95;catalog.py</code> | 31 | 22 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;tool&#95;inputs.py</code> | 133 | 0 |
+| <code>docs&#47;architecture&#47;semantic-tool-spec.md</code> | 3 | 0 |
+| <code>docs&#47;architecture&#47;typed-tool-inputs.md</code> | 101 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 11 | 2 |
+| <code>tests&#47;domain&#47;test&#95;tool&#95;inputs.py</code> | 206 | 0 |
+| <code>tests&#47;fixtures&#47;tool&#95;inputs.json</code> | 20 | 0 |
+| <code>tests&#47;test&#95;capability&#95;catalog.py</code> | 22 | 2 |
+
+### 2026-10-08 · feat(ui): extract application shell and responsive navigation (&#35;14)
+
+Commit: [65a3d974adb4f8e2e9ba72fe5d47a5b9b44b95ab](https://github.com/YoungJibbit95/YJarvis/commit/65a3d974adb4f8e2e9ba72fe5d47a5b9b44b95ab)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 19 | 67 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;AppShell.tsx</code> | 131 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;app-shell.css</code> | 236 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 1 | 285 |
+| <code>docs&#47;architecture&#47;product-application-shell.md</code> | 112 | 0 |
+
+### 2026-10-07 · feat(ui): establish YJUX-00A design tokens and native primitives (&#35;12)
+
+Commit: [1c9a338137c6211f88f88239d82cfb189d47ef7d](https://github.com/YoungJibbit95/YJarvis/commit/1c9a338137c6211f88f88239d82cfb189d47ef7d)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;desktop&#47;src&#47;design-system&#47;primitives.css</code> | 109 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;design-system&#47;tokens.css</code> | 44 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 18 | 104 |
+| <code>docs&#47;architecture&#47;product-experience-foundations.md</code> | 111 | 0 |
+
+### 2026-10-07 · feat(domain): add inert semantic tool specs and legacy capability catalog (&#35;11)
+
+Commit: [35a04e43598611e6cfc5c67ccafa05ae9915ad74](https://github.com/YoungJibbit95/YJarvis/commit/35a04e43598611e6cfc5c67ccafa05ae9915ad74)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 6 | 5 |
+| <code>CONTRIBUTING.md</code> | 10 | 9 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;&#95;&#95;init&#95;&#95;.py</code> | 3 | 1 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;capability&#95;catalog.py</code> | 63 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;tool&#95;spec.py</code> | 30 | 0 |
+| <code>docs&#47;architecture&#47;semantic-tool-spec.md</code> | 115 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 5 | 0 |
+| <code>tests&#47;domain&#47;test&#95;tool&#95;spec.py</code> | 90 | 0 |
+| <code>tests&#47;test&#95;capability&#95;catalog.py</code> | 102 | 0 |
+
+### 2026-10-07 · fix(startup): confirm Ollama health before taking local ownership (&#35;10)
+
+Commit: [bc18eb2fd11cc753e110acdf3d9a4472edf3950c](https://github.com/YoungJibbit95/YJarvis/commit/bc18eb2fd11cc753e110acdf3d9a4472edf3950c)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 6 | 6 |
+| <code>CONTRIBUTING.md</code> | 9 | 9 |
+| <code>docs&#47;architecture&#47;ollama-reuse-reliability.md</code> | 70 | 0 |
+| <code>scripts&#47;startup.cjs</code> | 8 | 1 |
+| <code>tests&#47;startup&#47;startup.test.cjs</code> | 120 | 4 |
+
+### 2026-10-07 · &#91;YJ2-04B&#93; Isolate legacy planner adapter (&#35;9)
+
+Commit: [662c6e73c40a6a5fba194b9cb9f81c2df151339c](https://github.com/YoungJibbit95/YJarvis/commit/662c6e73c40a6a5fba194b9cb9f81c2df151339c)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; test(planning): characterize legacy planner fallback and learning resolution
+
+&#42; refactor(planning): isolate legacy planner behind a small adapter</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 5 | 5 |
+| <code>CONTRIBUTING.md</code> | 8 | 8 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;planner.py</code> | 58 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;routing.py</code> | 4 | 40 |
+| <code>docs&#47;architecture&#47;README.md</code> | 9 | 0 |
+| <code>docs&#47;architecture&#47;deterministic-routing-stages.md</code> | 4 | 0 |
+| <code>docs&#47;architecture&#47;legacy-planner-adapter.md</code> | 61 | 0 |
+| <code>tests&#47;test&#95;legacy&#95;planner&#95;adapter.py</code> | 198 | 0 |
+| <code>tests&#47;test&#95;routing&#95;stages.py</code> | 4 | 3 |
+| <code>tests&#47;test&#95;turn&#95;lifecycle.py</code> | 2 | 2 |
+
+### 2026-10-07 · &#91;YJ2-04A&#93; Extract deterministic routing stages (&#35;8)
+
+Commit: [db6dd6738e8d55a61fbcc0af7ef364d80fbd9d31](https://github.com/YoungJibbit95/YJarvis/commit/db6dd6738e8d55a61fbcc0af7ef364d80fbd9d31)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>Externally reviewed and explicitly approved by the user.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 5 | 5 |
+| <code>CONTRIBUTING.md</code> | 8 | 7 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;routing.py</code> | 39 | 115 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;routing&#95;stages.py</code> | 158 | 0 |
+| <code>docs&#47;architecture&#47;README.md</code> | 9 | 0 |
+| <code>docs&#47;architecture&#47;deterministic-routing-stages.md</code> | 77 | 0 |
+| <code>tests&#47;test&#95;routing&#95;stages.py</code> | 252 | 0 |
+
+### 2026-10-07 · &#91;YJW-00B&#93; Enable native Windows text&#47;core startup (&#35;7)
+
+Commit: [399ce0b580ac64419cf53ee09d3c2cafafbe5906](https://github.com/YoungJibbit95/YJarvis/commit/399ce0b580ac64419cf53ee09d3c2cafafbe5906)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>Externally reviewed and explicitly approved by the user.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.env.example</code> | 3 | 1 |
+| <code>.github&#47;workflows&#47;ci.yml</code> | 10 | 0 |
+| <code>AGENTS.md</code> | 6 | 6 |
+| <code>CONTRIBUTING.md</code> | 10 | 10 |
+| <code>apps&#47;desktop&#47;electron&#47;main.cjs</code> | 27 | 104 |
+| <code>apps&#47;desktop&#47;package.json</code> | 1 | 1 |
+| <code>docs&#47;architecture&#47;README.md</code> | 7 | 0 |
+| <code>docs&#47;architecture&#47;windows-core-startup.md</code> | 77 | 0 |
+| <code>docs&#47;development.md</code> | 80 | 9 |
+| <code>package.json</code> | 5 | 4 |
+| <code>scripts&#47;dev.mjs</code> | 77 | 0 |
+| <code>scripts&#47;startup.cjs</code> | 146 | 0 |
+| <code>tests&#47;startup&#47;startup.test.cjs</code> | 223 | 0 |
+
+### 2026-10-07 · &#91;YJW-00A&#93; Establish Windows test and CI baseline (&#35;6)
+
+Commit: [495a6c63dde1b9bdc2fd3c657fdd1e1d5cd0574d](https://github.com/YoungJibbit95/YJarvis/commit/495a6c63dde1b9bdc2fd3c657fdd1e1d5cd0574d)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>Externally reviewed and accepted Windows test and CI baseline.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;pull&#95;request&#95;template.md</code> | 3 | 3 |
+| <code>.github&#47;workflows&#47;ci.yml</code> | 78 | 0 |
+| <code>AGENTS.md</code> | 6 | 5 |
+| <code>CONTRIBUTING.md</code> | 13 | 10 |
+| <code>docs&#47;architecture&#47;README.md</code> | 7 | 0 |
+| <code>docs&#47;architecture&#47;windows-test-ci-baseline.md</code> | 75 | 0 |
+| <code>docs&#47;development.md</code> | 47 | 7 |
+| <code>requirements-dev.txt</code> | 3 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 40 | 5 |
+| <code>tests&#47;test&#95;tool&#95;security.py</code> | 4 | 2 |
+
+### 2026-10-07 · &#91;YJ2-03&#93; Extract TurnEngine orchestration shell (&#35;5)
+
+Commit: [65490d251a24287dba1329dfaa8c70102a5e41e6](https://github.com/YoungJibbit95/YJarvis/commit/65490d251a24287dba1329dfaa8c70102a5e41e6)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; test(orchestration): characterize legacy turn and approval lifecycle
+
+&#42; refactor(orchestration): extract behavior-preserving TurnEngine shell</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 13 | 5 |
+| <code>CONTRIBUTING.md</code> | 26 | 13 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;agent&#95;service.py</code> | 25 | 592 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;&#95;&#95;init&#95;&#95;.py</code> | 1 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;responses.py</code> | 268 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;routing.py</code> | 213 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;turn&#95;engine.py</code> | 171 | 0 |
+| <code>docs&#47;architecture&#47;02&#95;WINDOWS&#95;CROSS&#95;PLATFORM&#95;ARCHITECTURE&#95;ADDENDUM.md</code> | 286 | 0 |
+| <code>docs&#47;architecture&#47;README.md</code> | 14 | 0 |
+| <code>docs&#47;architecture&#47;turn-engine-shell.md</code> | 126 | 0 |
+| <code>tests&#47;test&#95;turn&#95;lifecycle.py</code> | 480 | 0 |
+
+### 2026-10-06 · Merge pull request &#35;4 from YoungJibbit95&#47;yjv2&#47;02-persistence-migrations
+
+Commit: [ffe58b2d9259129641244524689165c08d548c84](https://github.com/YoungJibbit95/YJarvis/commit/ffe58b2d9259129641244524689165c08d548c84)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;db.py</code> | 7 | 111 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;&#95;&#95;init&#95;&#95;.py</code> | 6 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;errors.py</code> | 13 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;migrations&#47;&#95;&#95;init&#95;&#95;.py</code> | 1 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;migrations&#47;v001&#95;baseline.py</code> | 101 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;registry.py</code> | 42 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;runner.py</code> | 111 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;schema.py</code> | 67 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;sql.py</code> | 71 | 0 |
+| <code>docs&#47;architecture&#47;persistence-migrations.md</code> | 222 | 0 |
+| <code>tests&#47;fixtures&#47;legacy&#95;v1&#95;schema.sql</code> | 109 | 0 |
+| <code>tests&#47;persistence&#47;conftest.py</code> | 98 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;database&#95;integration.py</code> | 125 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;fail&#95;closed.py</code> | 152 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;initialization.py</code> | 84 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;registry&#95;atomicity.py</code> | 143 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;sqlite&#95;transactions.py</code> | 140 | 0 |
+
+### 2026-10-06 · test(persistence): prove legacy preservation, atomic rollback and WAL compatibility
+
+Commit: [6d683e512f912924859977da91912aa831e145ed](https://github.com/YoungJibbit95/YJarvis/commit/6d683e512f912924859977da91912aa831e145ed)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>Add independent frozen V1 fixtures and real-file tests for fresh&#47;adopted databases, existing Database APIs, FTS triggers, version ordering, failures and concurrent starts. Document conservative recognition, transaction ownership and recovery limits.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>docs&#47;architecture&#47;persistence-migrations.md</code> | 222 | 0 |
+| <code>tests&#47;fixtures&#47;legacy&#95;v1&#95;schema.sql</code> | 109 | 0 |
+| <code>tests&#47;persistence&#47;conftest.py</code> | 98 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;database&#95;integration.py</code> | 125 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;fail&#95;closed.py</code> | 152 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;initialization.py</code> | 84 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;registry&#95;atomicity.py</code> | 143 | 0 |
+| <code>tests&#47;persistence&#47;test&#95;sqlite&#95;transactions.py</code> | 140 | 0 |
+
+### 2026-10-06 · feat(persistence): add atomic migration runner and safe V1 adoption
+
+Commit: [41c0f3f1c0d66fe45dfc62d72d4e90c78f897d11](https://github.com/YoungJibbit95/YJarvis/commit/41c0f3f1c0d66fe45dfc62d72d4e90c78f897d11)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>Extract the frozen legacy schema, validate full schema&#47;history&#47;integrity before adoption, and commit each pending batch atomically. Preserve existing Database CRUD&#47;defaults and keep Domain Contracts isolated.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;db.py</code> | 7 | 111 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;&#95;&#95;init&#95;&#95;.py</code> | 6 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;errors.py</code> | 13 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;migrations&#47;&#95;&#95;init&#95;&#95;.py</code> | 1 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;migrations&#47;v001&#95;baseline.py</code> | 101 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;registry.py</code> | 42 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;runner.py</code> | 111 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;schema.py</code> | 67 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;sql.py</code> | 71 | 0 |
+
+### 2026-10-06 · Merge pull request &#35;3 from YoungJibbit95&#47;yjv2&#47;01-domain-contracts
+
+Commit: [f94799134a703920fef9e8d594a34b844a7afcfb](https://github.com/YoungJibbit95/YJarvis/commit/f94799134a703920fef9e8d594a34b844a7afcfb)
+
+Keine Dateiänderungen gegenüber dem ersten Parent.
+
+### 2026-10-06 · test(domain): cover contract boundaries, DAG validation and runtime isolation
+
+Commit: [491e03de101f9d858d638e6542867f4dbf1b2ae8](https://github.com/YoungJibbit95/YJarvis/commit/491e03de101f9d858d638e6542867f4dbf1b2ae8)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>Document the Pydantic choice, validation semantics, mutation limits and YJ2-01 no-runtime-integration boundary.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>docs&#47;architecture&#47;domain-contracts-v2.md</code> | 209 | 0 |
+| <code>tests&#47;domain&#47;conftest.py</code> | 70 | 0 |
+| <code>tests&#47;domain&#47;test&#95;action.py</code> | 93 | 0 |
+| <code>tests&#47;domain&#47;test&#95;contract&#95;boundaries.py</code> | 140 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 101 | 0 |
+| <code>tests&#47;domain&#47;test&#95;plan.py</code> | 135 | 0 |
+| <code>tests&#47;domain&#47;test&#95;policy&#95;observation.py</code> | 77 | 0 |
+| <code>tests&#47;domain&#47;test&#95;turn.py</code> | 65 | 0 |
+
+### 2026-10-06 · feat(domain): add isolated V2 contracts and deterministic validation
+
+Commit: [22512e84e27d76739503f3c89a90de4617d4f4cf](https://github.com/YoungJibbit95/YJarvis/commit/22512e84e27d76739503f3c89a90de4617d4f4cf)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;&#95;&#95;init&#95;&#95;.py</code> | 23 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;action.py</code> | 42 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;common.py</code> | 115 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;observation.py</code> | 28 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;plan.py</code> | 93 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;policy.py</code> | 23 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;turn.py</code> | 48 | 0 |
+
+### 2026-10-06 · &#91;YJ2-01&#93; Introduce V2 domain contracts (&#35;2)
+
+Commit: [744fd50e499acd0656b9592cbf4b3e6805e97e57](https://github.com/YoungJibbit95/YJarvis/commit/744fd50e499acd0656b9592cbf4b3e6805e97e57)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>Introduce isolated V2 domain records and focused validation&#47;isolation tests without wiring them into the legacy runtime.
+
+Externally reviewed and explicitly accepted by the user. Preserve the accepted UUID, nonempty-plan, tuple&#47;JSON-array, DAG, observation error-code and no-execution-authority decisions.
+
+YJ2-02 is authorized only after all four baseline checks pass on this main commit.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;&#95;&#95;init&#95;&#95;.py</code> | 23 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;action.py</code> | 42 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;common.py</code> | 115 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;observation.py</code> | 28 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;plan.py</code> | 93 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;policy.py</code> | 23 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;domain&#47;turn.py</code> | 48 | 0 |
+| <code>docs&#47;architecture&#47;domain-contracts-v2.md</code> | 209 | 0 |
+| <code>tests&#47;domain&#47;conftest.py</code> | 70 | 0 |
+| <code>tests&#47;domain&#47;test&#95;action.py</code> | 93 | 0 |
+| <code>tests&#47;domain&#47;test&#95;contract&#95;boundaries.py</code> | 140 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 101 | 0 |
+| <code>tests&#47;domain&#47;test&#95;plan.py</code> | 135 | 0 |
+| <code>tests&#47;domain&#47;test&#95;policy&#95;observation.py</code> | 77 | 0 |
+| <code>tests&#47;domain&#47;test&#95;turn.py</code> | 65 | 0 |
+
+### 2026-10-06 · &#91;YJ2-00&#93; Establish baseline CI and architecture guardrails (&#35;1)
+
+Commit: [76180f594319a076a6d8e8be74ee4584c6e9d029](https://github.com/YoungJibbit95/YJarvis/commit/76180f594319a076a6d8e8be74ee4584c6e9d029)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>Establish Python tests&#47;lint and desktop typecheck&#47;build CI, preserve the supplied V2 architecture, and document development setup and one-step external-review guardrails.
+
+Includes two type-only Web Audio corrections; no intentional runtime behavior changes or runtime dependency upgrades.
+
+Merged following the user&#x27;s explicit acceptance of the external YJ2-00 review. YJ2-01 remains gated on all four checks passing on this main commit.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;pull&#95;request&#95;template.md</code> | 65 | 0 |
+| <code>.github&#47;workflows&#47;ci.yml</code> | 118 | 0 |
+| <code>.gitignore</code> | 5 | 0 |
+| <code>.nvmrc</code> | 1 | 0 |
+| <code>.python-version</code> | 1 | 0 |
+| <code>AGENTS.md</code> | 25 | 0 |
+| <code>CONTRIBUTING.md</code> | 80 | 0 |
+| <code>README.md</code> | 30 | 5 |
+| <code>apps&#47;desktop&#47;package.json</code> | 1 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 2 | 2 |
+| <code>docs&#47;architecture&#47;README.md</code> | 30 | 0 |
+| <code>docs&#47;architecture&#47;YJarvis&#95;V2&#95;Architecture&#95;and&#95;Browser&#95;Agent&#95;Master&#95;Prompt.md</code> | 3338 | 0 |
+| <code>docs&#47;development.md</code> | 205 | 0 |
+| <code>package.json</code> | 1 | 0 |
+| <code>pytest.ini</code> | 3 | 0 |
+| <code>requirements-dev.txt</code> | 3 | 0 |
+| <code>ruff.toml</code> | 8 | 0 |
+| <code>tests&#47;test&#95;repository&#95;guardrails.py</code> | 39 | 0 |
+
+
+
+---
+Fachlich geprüft: 2026-10-08 · [Quellstand da5bd07a9836](https://github.com/YoungJibbit95/YJarvis/commit/da5bd07a9836b53461161bb7747fa26ed83fc32a). Git-Historie veröffentlicht bis [7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6).
