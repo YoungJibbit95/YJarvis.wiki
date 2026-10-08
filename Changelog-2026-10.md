@@ -2,6 +2,50 @@
 
 # Changelog 2026-10
 
+### 2026-10-08 · &#91;Windows Desktop&#93; Add installer, Ollama startup and custom titlebar (&#35;32)
+
+Commit: [37deeea6abfc7e1dc5b68d239f7e6e987bf42ffb](https://github.com/YoungJibbit95/YJarvis/commit/37deeea6abfc7e1dc5b68d239f7e6e987bf42ffb)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; feat(desktop): add Windows installer and installed app startup
+
+&#42; fix(desktop): retain the macOS system application menu</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 39 | 0 |
+| <code>.gitignore</code> | 2 | 0 |
+| <code>CONTRIBUTING.md</code> | 9 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;main.py</code> | 1 | 0 |
+| <code>apps&#47;desktop&#47;electron-builder.cjs</code> | 26 | 0 |
+| <code>apps&#47;desktop&#47;electron&#47;main.cjs</code> | 59 | 6 |
+| <code>apps&#47;desktop&#47;electron&#47;packaged.cjs</code> | 37 | 0 |
+| <code>apps&#47;desktop&#47;electron&#47;preload.cjs</code> | 6 | 1 |
+| <code>apps&#47;desktop&#47;package.json</code> | 4 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;DesktopFrame.tsx</code> | 22 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;app&#47;desktop-frame.css</code> | 20 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;globals.d.ts</code> | 5 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;main.tsx</code> | 2 | 1 |
+| <code>apps&#47;desktop&#47;vite.config.ts</code> | 1 | 0 |
+| <code>docs&#47;architecture&#47;windows-installer.md</code> | 117 | 0 |
+| <code>docs&#47;development.md</code> | 4 | 0 |
+| <code>package-lock.json</code> | 2821 | 142 |
+| <code>package.json</code> | 3 | 0 |
+| <code>packaging&#47;agent.spec</code> | 19 | 0 |
+| <code>packaging&#47;agent&#95;entry.py</code> | 23 | 0 |
+| <code>packaging&#47;requirements.txt</code> | 2 | 0 |
+| <code>scripts&#47;package-windows.mjs</code> | 31 | 0 |
+| <code>scripts&#47;smoke-packaged-backend.mjs</code> | 55 | 0 |
+| <code>scripts&#47;smoke-windows-installer.ps1</code> | 40 | 0 |
+| <code>scripts&#47;startup.cjs</code> | 11 | 1 |
+| <code>tests&#47;packaging&#47;electron-main.test.cjs</code> | 88 | 0 |
+| <code>tests&#47;packaging&#47;ollama.test.cjs</code> | 26 | 0 |
+| <code>tests&#47;packaging&#47;packaged.test.cjs</code> | 48 | 0 |
+| <code>tests&#47;startup&#47;startup.test.cjs</code> | 3 | 1 |
+
 ### 2026-10-08 · feat(providers): add read-only Windows Start Menu app resolver (&#35;31)
 
 Commit: [b6e4950061c7898d684551890354bd3b16d75a7d](https://github.com/YoungJibbit95/YJarvis/commit/b6e4950061c7898d684551890354bd3b16d75a7d)
@@ -689,4 +733,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [b6e4950061c7](https://github.com/YoungJibbit95/YJarvis/commit/b6e4950061c7898d684551890354bd3b16d75a7d).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [37deeea6abfc](https://github.com/YoungJibbit95/YJarvis/commit/37deeea6abfc7e1dc5b68d239f7e6e987bf42ffb).
