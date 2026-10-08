@@ -2,6 +2,19 @@
 
 # Changelog 2026-10
 
+### 2026-10-08 · feat(providers): add read-only Windows Start Menu app resolver (&#35;31)
+
+Commit: [b6e4950061c7898d684551890354bd3b16d75a7d](https://github.com/YoungJibbit95/YJarvis/commit/b6e4950061c7898d684551890354bd3b16d75a7d)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>AGENTS.md</code> | 6 | 6 |
+| <code>CONTRIBUTING.md</code> | 7 | 7 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;providers&#47;windows&#47;app&#95;resolver.py</code> | 143 | 0 |
+| <code>docs&#47;architecture&#47;windows-app-resolver.md</code> | 103 | 0 |
+| <code>tests&#47;domain&#47;test&#95;domain&#95;isolation.py</code> | 27 | 0 |
+| <code>tests&#47;test&#95;windows&#95;app&#95;resolver.py</code> | 418 | 0 |
+
 ### 2026-10-08 · feat(setup): add cross-platform base installers without models (&#35;30)
 
 Commit: [013c5a0347c3843b260c9e4463898360a2062397](https://github.com/YoungJibbit95/YJarvis/commit/013c5a0347c3843b260c9e4463898360a2062397)
@@ -676,4 +689,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [013c5a0347c3](https://github.com/YoungJibbit95/YJarvis/commit/013c5a0347c3843b260c9e4463898360a2062397).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [b6e4950061c7](https://github.com/YoungJibbit95/YJarvis/commit/b6e4950061c7898d684551890354bd3b16d75a7d).
