@@ -2,6 +2,43 @@
 
 # Changelog 2026-10
 
+### 2026-10-09 · &#91;YJBASE-01&#93; Restore green main CI after PR &#35;34 (&#35;35)
+
+Commit: [5009a625a44cfbe8f51f9a4b8f337e28db603c8b](https://github.com/YoungJibbit95/YJarvis/commit/5009a625a44cfbe8f51f9a4b8f337e28db603c8b)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; fix(ci): restore green baseline after PR &#35;34
+
+Restore actual packaging, startup and agent scripts, retaining dist:mac.
+Limit initial TypeScript roots to production source while keeping all
+unintegrated component files and their future transitive checks.
+Withdraw PR34-only tests for as-yet-unimplemented contracts and document
+the exact scope&#47;evidence; add real packaging regressions.
+
+Preserve new macOS tooling, native discovery, Voice and persisted data.
+
+&#42; fix(packaging): retain Windows output directory alongside macOS
+
+PR34 moved the shared electron-builder output to release&#47;, but existing
+Windows packaged-backend and NSIS smoke tests read release&#47;windows&#47;.
+Use platform-specific directories without changing the macOS output.
+Add deterministic Windows&#47;macOS config test and document CI failure.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;desktop&#47;electron-builder.cjs</code> | 2 | 1 |
+| <code>apps&#47;desktop&#47;tsconfig.json</code> | 2 | 1 |
+| <code>docs&#47;architecture&#47;ci-baseline-recovery-yjbase-01.md</code> | 43 | 0 |
+| <code>package.json</code> | 6 | 1 |
+| <code>tests&#47;packaging&#47;baseline-recovery.test.cjs</code> | 82 | 0 |
+| <code>tests&#47;test&#95;agent&#95;service&#95;settings&#95;cache.py</code> | 0 | 39 |
+| <code>tests&#47;test&#95;intent&#95;router.py</code> | 0 | 48 |
+| <code>tests&#47;test&#95;learning&#95;engine.py</code> | 0 | 60 |
+| <code>tests&#47;test&#95;perf&#95;metrics.py</code> | 0 | 81 |
+
 ### 2026-10-09 · Update copyright information in LICENSE file
 
 Commit: [ef47245253ded10543a3ff39be8d9e73f0f47601](https://github.com/YoungJibbit95/YJarvis/commit/ef47245253ded10543a3ff39be8d9e73f0f47601)
@@ -836,4 +873,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [ef47245253de](https://github.com/YoungJibbit95/YJarvis/commit/ef47245253ded10543a3ff39be8d9e73f0f47601).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [5009a625a44c](https://github.com/YoungJibbit95/YJarvis/commit/5009a625a44cfbe8f51f9a4b8f337e28db603c8b).
