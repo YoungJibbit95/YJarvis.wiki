@@ -2,6 +2,66 @@
 
 # Changelog 2026-10
 
+### 2026-10-09 · fix: fix macos build (&#35;34)
+
+Commit: [a23613aef7fa6973304b0db39fdd7b923599a0a4](https://github.com/YoungJibbit95/YJarvis/commit/a23613aef7fa6973304b0db39fdd7b923599a0a4)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.gitignore</code> | 38 | 16 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;audio.py</code> | 3 | 9 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;execution&#95;engine.py</code> | 131 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;intents&#47;&#95;&#95;init&#95;&#95;.py</code> | 3 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;intents&#47;confidence.py</code> | 33 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;intents&#47;context&#95;resolver.py</code> | 55 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;intents&#47;parser&#95;fast&#95;rules.py</code> | 14 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;intents&#47;parser&#95;semantic.py</code> | 211 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;intents&#47;router.py</code> | 103 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;native&#95;tools.py</code> | 73 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;persistence&#47;schema.py</code> | 24 | 1 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;components.py</code> | 49 | 5 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;readiness.py</code> | 5 | 1 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;system&#95;telemetry.py</code> | 147 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;tools&#47;capability&#95;tools.py</code> | 211 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;tools&#47;providers&#47;&#95;&#95;init&#95;&#95;.py</code> | 19 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;tools&#47;providers&#47;generic&#95;provider.py</code> | 307 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;tools&#47;providers&#47;macos&#95;provider.py</code> | 43 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;tools&#47;providers&#47;windows&#95;provider.py</code> | 24 | 0 |
+| <code>apps&#47;desktop&#47;electron-builder.cjs</code> | 5 | 2 |
+| <code>apps&#47;desktop&#47;electron&#47;packaged.cjs</code> | 2 | 2 |
+| <code>apps&#47;desktop&#47;package-mac.mjs</code> | 67 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 46 | 2 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;ApprovalsPanel.tsx</code> | 61 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;ArcReactor.tsx</code> | 436 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;CommandPalette.tsx</code> | 72 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;DraftBubble.tsx</code> | 32 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;HUDPanel.tsx</code> | 49 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;JarvisChat.tsx</code> | 125 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;LiveClock.tsx</code> | 17 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;MessageBubble.tsx</code> | 55 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;SettingsPanel.tsx</code> | 535 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;SmartHomePanel.tsx</code> | 102 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;SystemStatus.tsx</code> | 32 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;TimelineRow.tsx</code> | 30 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;components&#47;Visualizer.tsx</code> | 65 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;index.css</code> | 127 | 0 |
+| <code>docs&#47;architecture&#47;persistence-migrations.md</code> | 6 | 3 |
+| <code>docs&#47;architecture&#47;windows-installer.md</code> | 5 | 3 |
+| <code>docs&#47;development.md</code> | 8 | 0 |
+| <code>electron-builder.config.js</code> | 18 | 0 |
+| <code>package-lock.json</code> | 4 | 1 |
+| <code>package.json</code> | 4 | 5 |
+| <code>tests&#47;packaging&#47;packaged.test.cjs</code> | 3 | 1 |
+| <code>tests&#47;persistence&#47;test&#95;initialization.py</code> | 39 | 1 |
+| <code>tests&#47;test&#95;agent&#95;service&#95;settings&#95;cache.py</code> | 39 | 0 |
+| <code>tests&#47;test&#95;execution&#95;engine.py</code> | 69 | 0 |
+| <code>tests&#47;test&#95;intent&#95;router.py</code> | 48 | 0 |
+| <code>tests&#47;test&#95;learning&#95;engine.py</code> | 60 | 0 |
+| <code>tests&#47;test&#95;native&#95;tools.py</code> | 70 | 0 |
+| <code>tests&#47;test&#95;perf&#95;metrics.py</code> | 81 | 0 |
+| <code>tests&#47;test&#95;provider&#95;layer.py</code> | 42 | 0 |
+| <code>tests&#47;test&#95;setup&#95;readiness.py</code> | 10 | 0 |
+
 ### 2026-10-08 · feat(setup): add verified model and voice installation walkthrough (&#35;33)
 
 Commit: [2537e9362f2aeb97b3a07e80fb11f9156a56b994](https://github.com/YoungJibbit95/YJarvis/commit/2537e9362f2aeb97b3a07e80fb11f9156a56b994)
@@ -768,4 +828,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [2537e9362f2a](https://github.com/YoungJibbit95/YJarvis/commit/2537e9362f2aeb97b3a07e80fb11f9156a56b994).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [a23613aef7fa](https://github.com/YoungJibbit95/YJarvis/commit/a23613aef7fa6973304b0db39fdd7b923599a0a4).
