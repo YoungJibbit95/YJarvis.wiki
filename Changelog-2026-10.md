@@ -2,6 +2,47 @@
 
 # Changelog 2026-10
 
+### 2026-10-09 · &#91;YJCOM-02&#93; Add safe LLM-assisted intent understanding (&#35;38)
+
+Commit: [b0ef65f712109e3ee7a93b21d3a2fd9ae40ef3a4](https://github.com/YoungJibbit95/YJarvis/commit/b0ef65f712109e3ee7a93b21d3a2fd9ae40ef3a4)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; feat(conversation): add opt-in validated semantic pilot and scoped reminder follow-ups
+
+Re-use the default-off legacy planner switch with one bounded structured
+Ollama interpretation, an explicit five-tool allowlist, macOS-only support,
+grounded argument validation and normal durable Approval. Keep direct,
+learned, local and heuristic paths unchanged and fast.
+
+Add expiring per-session, single-field reminder clarifications with verified
+time&#47;title, cancellation, context switching and safety re-check before the
+existing approval lifecycle; never persist open intent or auto-execute.
+
+Add model mock &#47; negative security and end-to-end reminder tests, update old
+optional planner expectations and document opt-in support boundaries.
+
+&#42; test(semantic): avoid reserved pytest request parameter
+
+Rename the parametrized utterance argument only; retain all safety,
+model-output and hallucination rejection cases unchanged.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;llm.py</code> | 38 | 41 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;planner.py</code> | 41 | 32 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;routing.py</code> | 68 | 7 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;reminder&#95;clarification.py</code> | 193 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;semantic&#95;pilot.py</code> | 179 | 0 |
+| <code>docs&#47;architecture&#47;semantic-tool-understanding-yjcom-02.md</code> | 72 | 0 |
+| <code>tests&#47;test&#95;legacy&#95;planner&#95;adapter.py</code> | 67 | 61 |
+| <code>tests&#47;test&#95;reminder&#95;clarification.py</code> | 172 | 0 |
+| <code>tests&#47;test&#95;routing&#95;stages.py</code> | 13 | 6 |
+| <code>tests&#47;test&#95;semantic&#95;pilot.py</code> | 172 | 0 |
+| <code>tests&#47;test&#95;turn&#95;lifecycle.py</code> | 20 | 8 |
+
 ### 2026-10-09 · &#91;YJCOM-01&#93; Improve natural conversation and response responsiveness (&#35;37)
 
 Commit: [2374d4d5bb0636a36faf0df94a10b3e5b18e079d](https://github.com/YoungJibbit95/YJarvis/commit/2374d4d5bb0636a36faf0df94a10b3e5b18e079d)
@@ -976,4 +1017,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [2374d4d5bb06](https://github.com/YoungJibbit95/YJarvis/commit/2374d4d5bb0636a36faf0df94a10b3e5b18e079d).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [b0ef65f71210](https://github.com/YoungJibbit95/YJarvis/commit/b0ef65f712109e3ee7a93b21d3a2fd9ae40ef3a4).
