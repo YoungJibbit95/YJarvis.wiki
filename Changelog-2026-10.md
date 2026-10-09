@@ -2,6 +2,59 @@
 
 # Changelog 2026-10
 
+### 2026-10-09 · &#91;YJVOICE-01&#93; Fix wakeword, transcription and voice submission reliability (&#35;36)
+
+Commit: [8266ad3b1b6cd78107518421da708b772cf2baaf](https://github.com/YoungJibbit95/YJarvis/commit/8266ad3b1b6cd78107518421da708b772cf2baaf)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; fix(voice): finalize ordered wakeword and local Whisper input reliably
+
+Add capture-ordered segmented wakeword window, stop-safe per-recorder chunks,
+non-blocking final-only transcription, bounded ffmpeg&#47;whisper subprocess
+ownership, safe voice chat submission without blind retries, preserved
+pending entries across setup checks, visible voice states and MIME-aware uploads.
+Keep existing policy&#47;agent&#47;approval flow and TTS unchanged. Add focused
+hardware-free recorder&#47;queue&#47;STT regression suites and update wiki docs.
+
+&#42; test(voice): correct callback test harness and classify uncertain 5xx ACKs
+
+Use test-hook useCallback&#x27;s real contract rather than invoking callbacks
+on render; allow async Blob.text completion in fake recorder integration.
+Treat 5xx&#47;408&#47;429 chat acknowledgements as potentially accepted, requiring
+conscious retry, and cover this behavior with regression assertions.
+
+&#42; fix(voice): isolate wake activations and track actual run completion
+
+Bind each capture and ordered STT processor to its own voice activation,
+retain valid pre-Stop audio without carrying wakeword state into Restart.
+Keep accepted Agent runs busy across socket disconnect and distinguish
+terminal run IDs from HTTP ACKs including early websocket completion.
+Bound terminal event history, make local message IDs monotonic, snapshot
+TTS echo context at capture time and suppress recent short Jarvis echo.
+Bound final subprocess reaping and chat acknowledgement waits.
+Add focused lifecycle, race, echo, ID, timeout and cancellation tests.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 2 | 2 |
+| <code>README.md</code> | 2 | 2 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;audio.py</code> | 72 | 4 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;main.py</code> | 1 | 2 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;readiness.py</code> | 3 | 1 |
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 431 | 224 |
+| <code>apps&#47;desktop&#47;src&#47;api.ts</code> | 38 | 11 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 18 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;voice&#47;voiceReliability.ts</code> | 210 | 0 |
+| <code>docs&#47;wiki&#47;pages&#47;Sprache-und-Audio.md</code> | 25 | 7 |
+| <code>tests&#47;desktop&#47;product-presentation.test.cjs</code> | 2 | 1 |
+| <code>tests&#47;desktop&#47;voice-pipeline.test.cjs</code> | 535 | 0 |
+| <code>tests&#47;desktop&#47;voice-reliability.test.cjs</code> | 213 | 0 |
+| <code>tests&#47;test&#95;setup&#95;readiness.py</code> | 11 | 0 |
+| <code>tests&#47;test&#95;voice&#95;stt&#95;reliability.py</code> | 236 | 0 |
+
 ### 2026-10-09 · &#91;YJBASE-01&#93; Restore green main CI after PR &#35;34 (&#35;35)
 
 Commit: [5009a625a44cfbe8f51f9a4b8f337e28db603c8b](https://github.com/YoungJibbit95/YJarvis/commit/5009a625a44cfbe8f51f9a4b8f337e28db603c8b)
@@ -873,4 +926,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [5009a625a44c](https://github.com/YoungJibbit95/YJarvis/commit/5009a625a44cfbe8f51f9a4b8f337e28db603c8b).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [8266ad3b1b6c](https://github.com/YoungJibbit95/YJarvis/commit/8266ad3b1b6cd78107518421da708b772cf2baaf).
