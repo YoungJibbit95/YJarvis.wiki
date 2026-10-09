@@ -2,6 +2,56 @@
 
 # Changelog 2026-10
 
+### 2026-10-09 · &#91;YJCOM-01&#93; Improve natural conversation and response responsiveness (&#35;37)
+
+Commit: [2374d4d5bb0636a36faf0df94a10b3e5b18e079d](https://github.com/YoungJibbit95/YJarvis/commit/2374d4d5bb0636a36faf0df94a10b3e5b18e079d)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; fix(conversation): resolve local intent collisions and improve dialogue flow
+
+Replace substring-based date&#47;readiness matches with complete question
+patterns and restrict tool-heuristic fallthrough for ordinary discussion.
+Keep safety&#47;learning&#47;approval order and ask one concrete missing-detail
+question. Modernize default persona without rewriting old custom profiles.
+Use bounded same-session context, overlap independent prompt reads and
+publish the first real LLM token immediately; keep later stream&#47;TTS batching.
+Add golden routing, persona, memory isolation and first-token regressions.
+
+&#42; test(conversation): assert first-token streaming lifecycle accurately
+
+Streaming deliberately emits the first token immediately, followed by
+existing batches. Preserve all content&#47;final-state assertions and match
+all three actual token events without skipping or weakening tests.
+
+&#42; fix(conversation): preserve the full legacy tool intent catalog behind the dialogue gate
+
+Keep the existing conversational question filter, but consult the established
+pure legacy heuristic for other supported commands not covered by the short
+verb list. Preserve learned precedence, safety and approval, unknown &#47;tool
+protection, and existing prompt, persona and streaming changes.
+
+Cover every registered ToolRegistry heuristic plus music variants, seven
+conversational counterexamples, real approval boundaries, learned triggers,
+and safety precedence. Document that local clarification does not persist
+an open multi-turn tool intent.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;conversation&#95;helpers.py</code> | 132 | 148 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;db.py</code> | 5 | 3 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;memory.py</code> | 7 | 1 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;responses.py</code> | 20 | 4 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;routing.py</code> | 14 | 2 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;profile.py</code> | 32 | 11 |
+| <code>docs&#47;architecture&#47;conversation-polish-yjcom-01.md</code> | 86 | 0 |
+| <code>tests&#47;test&#95;agent&#95;service&#95;fast&#95;reply.py</code> | 45 | 2 |
+| <code>tests&#47;test&#95;conversation&#95;prompt&#95;polish.py</code> | 155 | 0 |
+| <code>tests&#47;test&#95;routing&#95;stages.py</code> | 163 | 11 |
+| <code>tests&#47;test&#95;turn&#95;lifecycle.py</code> | 91 | 2 |
+
 ### 2026-10-09 · &#91;YJVOICE-01&#93; Fix wakeword, transcription and voice submission reliability (&#35;36)
 
 Commit: [8266ad3b1b6cd78107518421da708b772cf2baaf](https://github.com/YoungJibbit95/YJarvis/commit/8266ad3b1b6cd78107518421da708b772cf2baaf)
@@ -926,4 +976,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [8266ad3b1b6c](https://github.com/YoungJibbit95/YJarvis/commit/8266ad3b1b6cd78107518421da708b772cf2baaf).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [2374d4d5bb06](https://github.com/YoungJibbit95/YJarvis/commit/2374d4d5bb0636a36faf0df94a10b3e5b18e079d).
