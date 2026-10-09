@@ -2,6 +2,14 @@
 
 # Changelog 2026-10
 
+### 2026-10-09 · Update copyright information in LICENSE file
+
+Commit: [ef47245253ded10543a3ff39be8d9e73f0f47601](https://github.com/YoungJibbit95/YJarvis/commit/ef47245253ded10543a3ff39be8d9e73f0f47601)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>LICENSE</code> | 674 | 0 |
+
 ### 2026-10-09 · fix: fix macos build (&#35;34)
 
 Commit: [a23613aef7fa6973304b0db39fdd7b923599a0a4](https://github.com/YoungJibbit95/YJarvis/commit/a23613aef7fa6973304b0db39fdd7b923599a0a4)
@@ -828,4 +836,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [a23613aef7fa](https://github.com/YoungJibbit95/YJarvis/commit/a23613aef7fa6973304b0db39fdd7b923599a0a4).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [ef47245253de](https://github.com/YoungJibbit95/YJarvis/commit/ef47245253ded10543a3ff39be8d9e73f0f47601).
