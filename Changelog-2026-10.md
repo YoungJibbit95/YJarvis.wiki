@@ -2,6 +2,72 @@
 
 # Changelog 2026-10
 
+### 2026-10-09 · &#91;YJCOM-03&#93; Let the LLM own responses using live OS capabilities (&#35;39)
+
+Commit: [768e1ab0bf38db5e364251adfda1258adbb918dd](https://github.com/YoungJibbit95/YJarvis/commit/768e1ab0bf38db5e364251adfda1258adbb918dd)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; feat(conversation): make normal dialogue LLM-first with live read-only toolkit facts
+
+Route greetings, thanks, readiness, capability and clock&#47;date questions through
+existing persona&#47;session Ollama streaming instead of canned Python replies.
+Offer two explicit native streaming tool calls: verified local timezone-aware
+system datetime and a read-only snapshot grounded in real registry&#47;platform
+availability, keeping unwired V2 capabilities clearly unavailable.
+
+Reject unknown, malformed, mixed or repeated OS calls; require real toolkit
+facts before any live time or capability claim. Preserve existing learned,
+safety, approval and voice lifecycles and keep tool-result summary unchanged.
+Add focused LLM-first, frozen-clock, capability and streaming tests.
+
+&#42; fix(llm): preserve JSON helper boundary while adding native streaming tools
+
+Restore the original &#95;extract&#95;json&#95;blob return and remove a sliced suffix
+from the old streaming function. No routing, capability, approval or test
+behavior changed.
+
+&#42; fix(conversation): preserve V2 domain isolation in live capability discovery
+
+Build the live snapshot from actual Legacy ToolRegistry instances without
+importing the independent V2 catalog into the legacy runtime. Mark the
+V2 domain explicitly unwired&#47;unavailable, preserving accepted separation.
+Correct a session-history integration test to use the existing keyword-only
+recording harness; retain every test and safety assertion.
+
+&#42; fix(conversation): keep unverified tool decision text off chat and TTS
+
+Conservatively recognize natural live datetime&#47;capability questions before
+starting native model tool selection; withhold all first-pass model content,
+reject mixed, missing or mismatched fact calls, and release tokens only after
+verified Toolkit data. Ordinary conversation keeps one early-streaming model
+request with no declared tools.
+
+Check real backend binaries by registered implementation class: open,
+pbpaste, pbcopy or osascript, without claiming OS permission&#47;target readiness.
+Reject multiple identical complete native tool call objects while preserving
+single-call JSON argument fragmentation.
+
+Add positive&#47;negative WebSocket event-level, cross-platform availability and
+native streaming regressions; preserve legacy approval and V2 boundaries.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;agent&#95;service.py</code> | 2 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;llm.py</code> | 87 | 4 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;responses.py</code> | 88 | 9 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;routing&#95;stages.py</code> | 4 | 31 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;runtime&#95;facts.py</code> | 252 | 0 |
+| <code>docs&#47;architecture&#47;llm-first-communication-os-facts.md</code> | 67 | 0 |
+| <code>tests&#47;test&#95;llm&#95;first&#95;communication.py</code> | 331 | 0 |
+| <code>tests&#47;test&#95;llm&#95;readonly&#95;stream.py</code> | 162 | 0 |
+| <code>tests&#47;test&#95;reminder&#95;clarification.py</code> | 3 | 1 |
+| <code>tests&#47;test&#95;routing&#95;stages.py</code> | 8 | 12 |
+| <code>tests&#47;test&#95;runtime&#95;facts.py</code> | 205 | 0 |
+| <code>tests&#47;test&#95;turn&#95;lifecycle.py</code> | 3 | 6 |
+
 ### 2026-10-09 · &#91;YJCOM-02&#93; Add safe LLM-assisted intent understanding (&#35;38)
 
 Commit: [b0ef65f712109e3ee7a93b21d3a2fd9ae40ef3a4](https://github.com/YoungJibbit95/YJarvis/commit/b0ef65f712109e3ee7a93b21d3a2fd9ae40ef3a4)
@@ -1017,4 +1083,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [b0ef65f71210](https://github.com/YoungJibbit95/YJarvis/commit/b0ef65f712109e3ee7a93b21d3a2fd9ae40ef3a4).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [768e1ab0bf38](https://github.com/YoungJibbit95/YJarvis/commit/768e1ab0bf38db5e364251adfda1258adbb918dd).
