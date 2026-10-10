@@ -2,6 +2,71 @@
 
 # Changelog 2026-10
 
+### 2026-10-10 · &#91;YJUX-01&#93; Improve microphone access and discovery-driven settings (&#35;40)
+
+Commit: [16da0c0d72abaa14dfb4d19c394fe7274c2c8dd9](https://github.com/YoungJibbit95/YJarvis/commit/16da0c0d72abaa14dfb4d19c394fe7274c2c8dd9)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; feat(desktop): add audio-only Electron permissions and discoverable device settings
+
+Implement origin-restricted Electron 33 audio media permissions with macOS TCC
+and NSMicrophoneUsageDescription; deny camera&#47;display and unrelated origins.
+Add exact device selection with local preference, safe Voice capture handoff,
+independent real-sample RMS&#47;MediaRecorder diagnostics and opt-in Whisper test.
+
+Present live Ollama tags, bounded managed Whisper&#47;Piper inventories and macOS
+system voices through four active settings sections. Preserve advanced fields,
+unsaved edits, existing SetupInstaller progress&#47;cancel and approval&#47;voice wiring.
+Add OS-permission, media-device, diagnostic, model inventory and regression
+tests plus manual-hardware verification instructions.
+
+&#42; test(desktop): exercise new microphone&#47;settings tests in CI and preserve packaged Electron boundary
+
+Keep new production settings separate from the historical, excluded experimental
+src&#47;components tree; use src&#47;settings&#47;IntelligentSettings for the active UI.
+Update packaged Electron main test stubs for strict microphone permission APIs
+and assert trusted audio-only checks; retain all preexisting smoke assertions.
+Execute all four new microphone&#47;inventory Node test files on both Ubuntu and
+Windows rather than accidentally leaving them outside explicit CI test lists.
+
+&#42; fix(microphone): number only real inputs and verify rendered diagnostics in Node mocks
+
+Filter phantom empty device IDs before assigning privacy-safe microphone
+labels. Exercise visibly rendered Whisper latency instead of serialized React
+nodes. Supply the browser AbortController to the isolated settings test VM;
+retain all existing positive and negative assertions unchanged.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 2 | 2 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;api.py</code> | 10 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;setup&#95;inventory.py</code> | 187 | 0 |
+| <code>apps&#47;desktop&#47;electron-builder.cjs</code> | 7 | 1 |
+| <code>apps&#47;desktop&#47;electron&#47;main.cjs</code> | 16 | 1 |
+| <code>apps&#47;desktop&#47;electron&#47;microphone-permissions.cjs</code> | 70 | 0 |
+| <code>apps&#47;desktop&#47;electron&#47;preload.cjs</code> | 1 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 50 | 213 |
+| <code>apps&#47;desktop&#47;src&#47;api.ts</code> | 9 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;globals.d.ts</code> | 1 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;settings&#47;IntelligentSettings.tsx</code> | 243 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;modelInventory.ts</code> | 46 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 34 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;voice&#47;MicrophoneSettings.tsx</code> | 284 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;voice&#47;microphoneDevices.ts</code> | 63 | 0 |
+| <code>docs&#47;architecture&#47;microphone-settings-yjux-01.md</code> | 51 | 0 |
+| <code>tests&#47;desktop&#47;microphone-devices.test.cjs</code> | 62 | 0 |
+| <code>tests&#47;desktop&#47;microphone-permissions.test.cjs</code> | 107 | 0 |
+| <code>tests&#47;desktop&#47;microphone-settings.test.cjs</code> | 213 | 0 |
+| <code>tests&#47;desktop&#47;model-inventory.test.cjs</code> | 185 | 0 |
+| <code>tests&#47;desktop&#47;product-presentation.test.cjs</code> | 3 | 1 |
+| <code>tests&#47;desktop&#47;voice-pipeline.test.cjs</code> | 4 | 1 |
+| <code>tests&#47;packaging&#47;electron-main.test.cjs</code> | 37 | 3 |
+| <code>tests&#47;startup&#47;startup.test.cjs</code> | 8 | 1 |
+| <code>tests&#47;test&#95;setup&#95;inventory.py</code> | 141 | 0 |
+
 ### 2026-10-09 · &#91;YJCOM-03&#93; Let the LLM own responses using live OS capabilities (&#35;39)
 
 Commit: [768e1ab0bf38db5e364251adfda1258adbb918dd](https://github.com/YoungJibbit95/YJarvis/commit/768e1ab0bf38db5e364251adfda1258adbb918dd)
@@ -1083,4 +1148,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [768e1ab0bf38](https://github.com/YoungJibbit95/YJarvis/commit/768e1ab0bf38db5e364251adfda1258adbb918dd).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [16da0c0d72ab](https://github.com/YoungJibbit95/YJarvis/commit/16da0c0d72abaa14dfb4d19c394fe7274c2c8dd9).
