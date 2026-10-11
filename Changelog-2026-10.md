@@ -2,6 +2,31 @@
 
 # Changelog 2026-10
 
+### 2026-10-11 · &#91;YJUX-02&#93; Resolve post-merge UI review findings (&#35;43)
+
+Commit: [bad64ef4b9ce67a11b72f11d930e6bf5603ec761](https://github.com/YoungJibbit95/YJarvis/commit/bad64ef4b9ce67a11b72f11d930e6bf5603ec761)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; &#91;YJUX-02&#93; Resolve post-merge UI review findings
+
+&#42; &#91;YJUX-02&#93; Invalidate microphone proof across Settings device changes</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 3 | 2 |
+| <code>apps&#47;desktop&#47;src&#47;settings&#47;IntelligentSettings.tsx</code> | 38 | 5 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 11 | 1 |
+| <code>apps&#47;desktop&#47;src&#47;voice&#47;MicrophoneSettings.tsx</code> | 61 | 36 |
+| <code>docs&#47;architecture&#47;yjux-02-voice-settings.md</code> | 79 | 11 |
+| <code>tests&#47;desktop&#47;microphone-settings.test.cjs</code> | 117 | 9 |
+| <code>tests&#47;desktop&#47;microphone-strict-react.test.cjs</code> | 125 | 13 |
+| <code>tests&#47;desktop&#47;model-inventory.test.cjs</code> | 48 | 2 |
+| <code>tests&#47;desktop&#47;product-presentation.test.cjs</code> | 29 | 2 |
+| <code>tests&#47;desktop&#47;voice-pipeline.test.cjs</code> | 23 | 0 |
+
 ### 2026-10-11 · &#91;YJUX-02&#93; Fix microphone recovery and redesign intelligent settings (&#35;41)
 
 Commit: [666a9da0482b9b9cd84c1159f4300a46e951bc6b](https://github.com/YoungJibbit95/YJarvis/commit/666a9da0482b9b9cd84c1159f4300a46e951bc6b)
@@ -1231,4 +1256,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [666a9da0482b](https://github.com/YoungJibbit95/YJarvis/commit/666a9da0482b9b9cd84c1159f4300a46e951bc6b).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [bad64ef4b9ce](https://github.com/YoungJibbit95/YJarvis/commit/bad64ef4b9ce67a11b72f11d930e6bf5603ec761).
