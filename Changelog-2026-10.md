@@ -2,6 +2,89 @@
 
 # Changelog 2026-10
 
+### 2026-10-11 · &#91;YJUX-02&#93; Fix microphone recovery and redesign intelligent settings (&#35;41)
+
+Commit: [666a9da0482b9b9cd84c1159f4300a46e951bc6b](https://github.com/YoungJibbit95/YJarvis/commit/666a9da0482b9b9cd84c1159f4300a46e951bc6b)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; fix(voice): recover React StrictMode microphone and live device selection
+
+Restore mounted media lifetime after StrictMode effect replay; invalidate
+stale getUserMedia completions and make resource cleanup idempotent. Use
+current selected device ref for all Voice entry points incl memoized palette.
+
+Provide origin-checked, fixed OS microphone privacy settings IPC, explicit
+audio-only permission probe with track cleanup, real diagnostic stages and
+safe recorder finalization timeout without changing wakeword&#47;queue&#47;TTS.
+
+Add real react-dom StrictMode mount, Windows&#47;macOS privacy navigation,
+exact-device Voice and media regression tests, plus P0 documentation.
+This is the first P0-only checkpoint; P1 settings redesign not yet implemented.
+
+&#42; fix(settings): wire existing P0 microphone Voice-test props
+
+Expose and pass through Voice stage&#47;start callback from App to the actual
+MicrophoneSettings child, preserving prior Settings behavior before P1.
+
+&#42; test(yjux-02): fix Node navigator descriptor and packaged recovery IPC harness
+
+Keep the real React.StrictMode setup-cleanup-setup test, restoring all global
+property descriptors even when tests fail. Load the shipped microphone recovery
+module into packaged main&#x27;s VM and assert only trusted renderer access to the
+fixed Windows privacy Settings URI, never arbitrary shell input.
+
+&#42; test(yjux-02): flush real analyzer updates through React act in StrictMode
+
+Keep the real StrictMode mount&#47;unmount and signal recognition assertions;
+execute the simulated interval inside act so React commits the meter update
+before inspection on Node 22 and Windows runners.
+
+&#42; feat(yjux-02): finish source-backed Settings dashboard and model&#47;voice libraries
+
+Replace form-first Settings entry with responsive overview&#47;status cards and
+contextual navigation. Display separate real installed Ollama&#47;Whisper&#47;Piper
+selection cards and curated installable catalog choices, never conflating file
+presence with successful hardware&#47;inference. Wire card installs into the
+existing explicitly confirmed SetupInstaller without new download mechanisms.
+
+Add live microphone verification evidence, local draft save&#47;discard&#47;error
+states, app navigation warning, preserved custom settings and accessible
+voice preview behavior. Expand active Settings and GuidedInstaller regression
+tests and document manual hardware boundaries.
+
+&#42; test(yjux-02): assert actual visible JSX choices and unsaved navigation safety
+
+Use rendered text-node concatenation rather than JSON child serialization for
+installer cards with adjacent text. Retain Whisper&#47;Piper prefill assertions.
+Add explicit save-failure preservation and Settings-to-Chat dirty navigation
+rejection&#47;acceptance tests, without reducing any existing coverage.</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>.github&#47;workflows&#47;ci.yml</code> | 5 | 2 |
+| <code>apps&#47;desktop&#47;electron&#47;main.cjs</code> | 6 | 1 |
+| <code>apps&#47;desktop&#47;electron&#47;microphone-recovery.cjs</code> | 42 | 0 |
+| <code>apps&#47;desktop&#47;electron&#47;preload.cjs</code> | 1 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;App.tsx</code> | 23 | 6 |
+| <code>apps&#47;desktop&#47;src&#47;globals.d.ts</code> | 1 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;settings&#47;IntelligentSettings.tsx</code> | 339 | 32 |
+| <code>apps&#47;desktop&#47;src&#47;setup&#47;GuidedInstaller.tsx</code> | 19 | 2 |
+| <code>apps&#47;desktop&#47;src&#47;styles.css</code> | 137 | 0 |
+| <code>apps&#47;desktop&#47;src&#47;voice&#47;MicrophoneSettings.tsx</code> | 183 | 30 |
+| <code>docs&#47;architecture&#47;yjux-02-voice-settings.md</code> | 124 | 0 |
+| <code>tests&#47;desktop&#47;guided-setup.test.cjs</code> | 1 | 1 |
+| <code>tests&#47;desktop&#47;microphone-recovery.test.cjs</code> | 59 | 0 |
+| <code>tests&#47;desktop&#47;microphone-settings.test.cjs</code> | 52 | 3 |
+| <code>tests&#47;desktop&#47;microphone-strict-react.test.cjs</code> | 209 | 0 |
+| <code>tests&#47;desktop&#47;model-inventory.test.cjs</code> | 117 | 2 |
+| <code>tests&#47;desktop&#47;product-presentation.test.cjs</code> | 27 | 0 |
+| <code>tests&#47;desktop&#47;voice-pipeline.test.cjs</code> | 47 | 4 |
+| <code>tests&#47;packaging&#47;electron-main.test.cjs</code> | 38 | 3 |
+| <code>tests&#47;startup&#47;startup.test.cjs</code> | 2 | 1 |
+
 ### 2026-10-10 · &#91;YJUX-01&#93; Improve microphone access and discovery-driven settings (&#35;40)
 
 Commit: [16da0c0d72abaa14dfb4d19c394fe7274c2c8dd9](https://github.com/YoungJibbit95/YJarvis/commit/16da0c0d72abaa14dfb4d19c394fe7274c2c8dd9)
@@ -1148,4 +1231,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [16da0c0d72ab](https://github.com/YoungJibbit95/YJarvis/commit/16da0c0d72abaa14dfb4d19c394fe7274c2c8dd9).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [666a9da0482b](https://github.com/YoungJibbit95/YJarvis/commit/666a9da0482b9b9cd84c1159f4300a46e951bc6b).
