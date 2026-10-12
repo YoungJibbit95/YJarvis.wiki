@@ -2,6 +2,34 @@
 
 # Changelog 2026-10
 
+### 2026-10-12 · &#91;YJCORE-01&#93; Let the LLM narrate verified tool outcomes (&#35;42)
+
+Commit: [68fa1df76e096dce45ee0c42f39012df0efe27a3](https://github.com/YoungJibbit95/YJarvis/commit/68fa1df76e096dce45ee0c42f39012df0efe27a3)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; test(yjcore-01): characterize approved tool result communication
+
+&#42; feat(yjcore-01): narrate verified pilot outcomes with bounded local completion
+
+&#42; test(yjcore-01): verify default chat isolation and normalize model selection
+
+&#42; fix(core): bind narration claims to completed OS commands</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;agent&#95;service.py</code> | 1 | 1 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;llm.py</code> | 31 | 4 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;legacy&#95;responses.py</code> | 37 | 34 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;tool&#95;narration.py</code> | 170 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;turn&#95;engine.py</code> | 15 | 1 |
+| <code>docs&#47;architecture&#47;llm-tool-result-yjcore-01.md</code> | 238 | 0 |
+| <code>tests&#47;test&#95;tool&#95;narration&#95;transport.py</code> | 215 | 0 |
+| <code>tests&#47;test&#95;tool&#95;result&#95;communication.py</code> | 533 | 0 |
+| <code>tests&#47;test&#95;turn&#95;lifecycle.py</code> | 22 | 3 |
+
 ### 2026-10-11 · &#91;YJUX-02&#93; Resolve post-merge UI review findings (&#35;43)
 
 Commit: [bad64ef4b9ce67a11b72f11d930e6bf5603ec761](https://github.com/YoungJibbit95/YJarvis/commit/bad64ef4b9ce67a11b72f11d930e6bf5603ec761)
@@ -1256,4 +1284,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [bad64ef4b9ce](https://github.com/YoungJibbit95/YJarvis/commit/bad64ef4b9ce67a11b72f11d930e6bf5603ec761).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [68fa1df76e09](https://github.com/YoungJibbit95/YJarvis/commit/68fa1df76e096dce45ee0c42f39012df0efe27a3).
