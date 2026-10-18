@@ -2,6 +2,19 @@
 
 # Changelog 2026-10
 
+### 2026-10-18 · fix(security): atomically claim pending approvals before execution (&#35;44)
+
+Commit: [c658187b3297426371163431f9f9eb87ae82e5db](https://github.com/YoungJibbit95/YJarvis/commit/c658187b3297426371163431f9f9eb87ae82e5db)
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;db.py</code> | 13 | 3 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;orchestration&#47;turn&#95;engine.py</code> | 9 | 14 |
+| <code>docs&#47;architecture&#47;README.md</code> | 3 | 0 |
+| <code>docs&#47;architecture&#47;atomic-approval-claim-yjsec-01.md</code> | 124 | 0 |
+| <code>docs&#47;architecture&#47;llm-tool-result-yjcore-01.md</code> | 2 | 0 |
+| <code>tests&#47;test&#95;approval&#95;claim.py</code> | 380 | 0 |
+
 ### 2026-10-12 · &#91;YJCORE-01&#93; Let the LLM narrate verified tool outcomes (&#35;42)
 
 Commit: [68fa1df76e096dce45ee0c42f39012df0efe27a3](https://github.com/YoungJibbit95/YJarvis/commit/68fa1df76e096dce45ee0c42f39012df0efe27a3)
@@ -1284,4 +1297,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [68fa1df76e09](https://github.com/YoungJibbit95/YJarvis/commit/68fa1df76e096dce45ee0c42f39012df0efe27a3).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [c658187b3297](https://github.com/YoungJibbit95/YJarvis/commit/c658187b3297426371163431f9f9eb87ae82e5db).
