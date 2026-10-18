@@ -2,6 +2,27 @@
 
 # Changelog 2026-10
 
+### 2026-10-18 · &#91;YJSEC-02A&#93; Add inert local API caller security foundation (&#35;46)
+
+Commit: [32fd26a695d0c690d9e6e82facbed093cb3b88f8](https://github.com/YoungJibbit95/YJarvis/commit/32fd26a695d0c690d9e6e82facbed093cb3b88f8)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; feat(security): add inert local caller authentication foundation
+
+&#42; test(security): close caller ownership and lifespan inventory gaps</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;caller&#95;auth&#47;&#95;&#95;init&#95;&#95;.py</code> | 1 | 0 |
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;caller&#95;auth&#47;core.py</code> | 128 | 0 |
+| <code>docs&#47;architecture&#47;local-api-caller-security-yjsec-02a.md</code> | 228 | 0 |
+| <code>docs&#47;security&#47;local-api-route-inventory.json</code> | 120 | 0 |
+| <code>tests&#47;test&#95;local&#95;api&#95;inventory.py</code> | 396 | 0 |
+| <code>tests&#47;test&#95;local&#95;caller&#95;auth.py</code> | 239 | 0 |
+
 ### 2026-10-18 · &#91;YJNX-01A&#93; Add inert Nexus protocol contracts and conformance (&#35;45)
 
 Commit: [bd78c84003b310b72eced2092873a060250c9185](https://github.com/YoungJibbit95/YJarvis/commit/bd78c84003b310b72eced2092873a060250c9185)
@@ -1323,4 +1344,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [bd78c84003b3](https://github.com/YoungJibbit95/YJarvis/commit/bd78c84003b310b72eced2092873a060250c9185).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [32fd26a695d0](https://github.com/YoungJibbit95/YJarvis/commit/32fd26a695d0c690d9e6e82facbed093cb3b88f8).
