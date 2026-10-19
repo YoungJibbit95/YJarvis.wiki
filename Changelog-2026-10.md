@@ -2,6 +2,25 @@
 
 # Changelog 2026-10
 
+### 2026-10-19 · &#91;YJSEC-02B&#47;B1&#93; Add inert current credential registry (&#35;47)
+
+Commit: [07b165d3844a0c003118e9d47f47911cd5415571](https://github.com/YoungJibbit95/YJarvis/commit/07b165d3844a0c003118e9d47f47911cd5415571)
+
+<details><summary>Commit-Beschreibung</summary>
+
+<pre>&#42; feat(security): add inert current credential registry for YJSEC-02B B1
+
+&#42; test(security): preserve revocation precedence at lifetime boundaries</pre>
+
+</details>
+
+| Geänderter Pfad | Hinzugefügt | Entfernt |
+|---|---:|---:|
+| <code>apps&#47;agent&#47;jarvis&#95;agent&#47;caller&#95;auth&#47;registry.py</code> | 236 | 0 |
+| <code>docs&#47;architecture&#47;local-caller-registry-yjsec-02b1.md</code> | 130 | 0 |
+| <code>tests&#47;test&#95;local&#95;caller&#95;auth.py</code> | 5 | 0 |
+| <code>tests&#47;test&#95;local&#95;caller&#95;registry.py</code> | 512 | 0 |
+
 ### 2026-10-18 · &#91;YJSEC-02A&#93; Add inert local API caller security foundation (&#35;46)
 
 Commit: [32fd26a695d0c690d9e6e82facbed093cb3b88f8](https://github.com/YoungJibbit95/YJarvis/commit/32fd26a695d0c690d9e6e82facbed093cb3b88f8)
@@ -1344,4 +1363,4 @@ Merged following the user&#x27;s explicit acceptance of the external YJ2-00 revi
 
 
 ---
-Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [32fd26a695d0](https://github.com/YoungJibbit95/YJarvis/commit/32fd26a695d0c690d9e6e82facbed093cb3b88f8).
+Fachlich geprüft: 2026-10-08 · [Quellstand 7419614bfa3c](https://github.com/YoungJibbit95/YJarvis/commit/7419614bfa3ce97e038db9c0bec06f24c5b3acb6). Git-Historie veröffentlicht bis [07b165d3844a](https://github.com/YoungJibbit95/YJarvis/commit/07b165d3844a0c003118e9d47f47911cd5415571).
